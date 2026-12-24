@@ -1,0 +1,1826 @@
+{
+ "about": "Real gels that lane_network.npz learned from. It also learned from about 11,000 gels drawn by a program. Claude, an AI model, marked the lanes; no person has checked them.",
+ "gelgenie": {
+  "credit": "Aquilina and others, GelGenie, https://doi.org/10.1038/s41467-025-59189-0",
+  "source": "https://zenodo.org/records/14641949",
+  "license": "CC BY 4.0",
+  "sets_of_lanes": 84,
+  "pictures": 67,
+  "sets": [
+   {
+    "id": "00L",
+    "file": "external_gels/images/20190416 Gel1 Gold A15.tif",
+    "box": [
+     0,
+     0,
+     682,
+     1040
+    ]
+   },
+   {
+    "id": "00R",
+    "file": "external_gels/images/20190416 Gel1 Gold A15.tif",
+    "box": [
+     682,
+     0,
+     1392,
+     1040
+    ]
+   },
+   {
+    "id": "01L",
+    "file": "external_gels/images/20190627 A15  Acetate and Phosphate Buffer Heat to 80 deg.tif",
+    "box": [
+     0,
+     0,
+     696,
+     1040
+    ]
+   },
+   {
+    "id": "01R",
+    "file": "external_gels/images/20190627 A15  Acetate and Phosphate Buffer Heat to 80 deg.tif",
+    "box": [
+     696,
+     0,
+     1392,
+     1040
+    ]
+   },
+   {
+    "id": "02L",
+    "file": "external_gels/images/20190808 A15 Acetate Buffer pH 4 NoUrea during incubation Heat to 80 deg add EDTA.tif",
+    "box": [
+     0,
+     0,
+     696,
+     1040
+    ]
+   },
+   {
+    "id": "02R",
+    "file": "external_gels/images/20190808 A15 Acetate Buffer pH 4 NoUrea during incubation Heat to 80 deg add EDTA.tif",
+    "box": [
+     696,
+     0,
+     1392,
+     1040
+    ]
+   },
+   {
+    "id": "03L",
+    "file": "external_gels/images/202008031 G15 pH 4 pH8 25 mM NaCl.tif",
+    "box": [
+     0,
+     0,
+     696,
+     1040
+    ]
+   },
+   {
+    "id": "03R",
+    "file": "external_gels/images/202008031 G15 pH 4 pH8 25 mM NaCl.tif",
+    "box": [
+     696,
+     0,
+     1392,
+     1040
+    ]
+   },
+   {
+    "id": "04L",
+    "file": "external_gels/images/20200904 G15 Au Conc pH 4 25 mM NaCl.tif",
+    "box": [
+     0,
+     0,
+     689,
+     1040
+    ]
+   },
+   {
+    "id": "04R",
+    "file": "external_gels/images/20200904 G15 Au Conc pH 4 25 mM NaCl.tif",
+    "box": [
+     689,
+     0,
+     1392,
+     1040
+    ]
+   },
+   {
+    "id": "05",
+    "file": "external_gels/images/20210113-3 elements-4% agaroase  L R LR LMR from 18nt to 24nt-90V90min.tif",
+    "box": [
+     0,
+     0,
+     5000,
+     2000
+    ]
+   },
+   {
+    "id": "06",
+    "file": "external_gels/images/20210131-[Cy2].tif",
+    "box": [
+     0,
+     0,
+     5000,
+     2000
+    ]
+   },
+   {
+    "id": "07a",
+    "file": "external_gels/images/20210802-120min-[Cy2].tif",
+    "box": [
+     0,
+     0,
+     2500,
+     1442
+    ]
+   },
+   {
+    "id": "07b",
+    "file": "external_gels/images/20210802-120min-[Cy2].tif",
+    "box": [
+     0,
+     1442,
+     2500,
+     2500
+    ]
+   },
+   {
+    "id": "08",
+    "file": "external_gels/images/20211120-2%  agarose 90V 65min ratio test of 250nM and 450nM.tif",
+    "box": [
+     0,
+     0,
+     3000,
+     3000
+    ]
+   },
+   {
+    "id": "09",
+    "file": "external_gels/images/20211207 ATP blocker test- 5mM ATP on 7 different groups of DX structure 90v90min.tif",
+    "box": [
+     0,
+     0,
+     5000,
+     2000
+    ]
+   },
+   {
+    "id": "10",
+    "file": "external_gels/images/Gel_1.Tif",
+    "box": [
+     0,
+     0,
+     1950,
+     1950
+    ]
+   },
+   {
+    "id": "11",
+    "file": "external_gels/images/Gel_2.Tif",
+    "box": [
+     0,
+     0,
+     1950,
+     1950
+    ]
+   },
+   {
+    "id": "12",
+    "file": "external_gels/images/Gel_4.Tif",
+    "box": [
+     0,
+     0,
+     1950,
+     1950
+    ]
+   },
+   {
+    "id": "13",
+    "file": "external_gels/images/Gel_5.Tif",
+    "box": [
+     0,
+     0,
+     1950,
+     1950
+    ]
+   },
+   {
+    "id": "14a",
+    "file": "external_gels/images/Gel_7.Tif",
+    "box": [
+     0,
+     0,
+     1950,
+     1026
+    ]
+   },
+   {
+    "id": "14b",
+    "file": "external_gels/images/Gel_7.Tif",
+    "box": [
+     0,
+     1026,
+     1950,
+     1950
+    ]
+   },
+   {
+    "id": "15",
+    "file": "matthew_gels_2/images/180.tif",
+    "box": [
+     0,
+     0,
+     1360,
+     1024
+    ]
+   },
+   {
+    "id": "16",
+    "file": "matthew_gels_2/images/183.tif",
+    "box": [
+     0,
+     0,
+     1360,
+     1024
+    ]
+   },
+   {
+    "id": "17",
+    "file": "matthew_gels_2/images/58.png",
+    "box": [
+     0,
+     0,
+     543,
+     328
+    ]
+   },
+   {
+    "id": "19",
+    "file": "matthew_gels_2/images/50.tif",
+    "box": [
+     0,
+     0,
+     1360,
+     1024
+    ]
+   },
+   {
+    "id": "20",
+    "file": "matthew_gels_2/images/51.tif",
+    "box": [
+     0,
+     0,
+     1360,
+     1024
+    ]
+   },
+   {
+    "id": "22",
+    "file": "matthew_gels_2/images/23.tif",
+    "box": [
+     0,
+     0,
+     1360,
+     1024
+    ]
+   },
+   {
+    "id": "23",
+    "file": "matthew_gels_2/images/25.tif",
+    "box": [
+     0,
+     0,
+     1360,
+     1024
+    ]
+   },
+   {
+    "id": "25",
+    "file": "matthew_gels_2/test_images/216.tif",
+    "box": [
+     0,
+     0,
+     1500,
+     1500
+    ]
+   },
+   {
+    "id": "26",
+    "file": "matthew_gels_2/images/1.tif",
+    "box": [
+     0,
+     0,
+     1360,
+     1024
+    ]
+   },
+   {
+    "id": "27",
+    "file": "matthew_gels_2/images/2.tif",
+    "box": [
+     0,
+     0,
+     1360,
+     1024
+    ]
+   },
+   {
+    "id": "29a",
+    "file": "matthew_gels_2/images/60.png",
+    "box": [
+     0,
+     0,
+     1823,
+     729
+    ]
+   },
+   {
+    "id": "29b",
+    "file": "matthew_gels_2/images/60.png",
+    "box": [
+     0,
+     729,
+     1823,
+     1458
+    ]
+   },
+   {
+    "id": "31a",
+    "file": "matthew_gels_2/images/62.png",
+    "box": [
+     0,
+     0,
+     1823,
+     729
+    ]
+   },
+   {
+    "id": "31b",
+    "file": "matthew_gels_2/images/62.png",
+    "box": [
+     0,
+     729,
+     1823,
+     1458
+    ]
+   },
+   {
+    "id": "33a",
+    "file": "matthew_gels_2/images/64.png",
+    "box": [
+     0,
+     0,
+     1722,
+     688
+    ]
+   },
+   {
+    "id": "33b",
+    "file": "matthew_gels_2/images/64.png",
+    "box": [
+     0,
+     688,
+     1722,
+     1377
+    ]
+   },
+   {
+    "id": "35a",
+    "file": "matthew_gels_2/images/66.png",
+    "box": [
+     0,
+     0,
+     1722,
+     678
+    ]
+   },
+   {
+    "id": "35b",
+    "file": "matthew_gels_2/images/66.png",
+    "box": [
+     0,
+     678,
+     1722,
+     1357
+    ]
+   },
+   {
+    "id": "37a",
+    "file": "matthew_gels_2/images/68.png",
+    "box": [
+     0,
+     0,
+     1722,
+     688
+    ]
+   },
+   {
+    "id": "37b",
+    "file": "matthew_gels_2/images/68.png",
+    "box": [
+     0,
+     688,
+     1722,
+     1377
+    ]
+   },
+   {
+    "id": "39",
+    "file": "matthew_gels_2/images/187.tif",
+    "box": [
+     0,
+     0,
+     1360,
+     1024
+    ]
+   },
+   {
+    "id": "40",
+    "file": "matthew_gels_2/images/34.tif",
+    "box": [
+     0,
+     0,
+     1360,
+     1024
+    ]
+   },
+   {
+    "id": "46",
+    "file": "matthew_gels_2/val_images/36.tif",
+    "box": [
+     0,
+     0,
+     1360,
+     1024
+    ]
+   },
+   {
+    "id": "41",
+    "file": "matthew_gels_2/images/37.png",
+    "box": [
+     0,
+     0,
+     1062,
+     850
+    ]
+   },
+   {
+    "id": "43",
+    "file": "matthew_gels_2/images/39.png",
+    "box": [
+     0,
+     0,
+     1062,
+     850
+    ]
+   },
+   {
+    "id": "47a",
+    "file": "matthew_gels_2/images/208.tif",
+    "box": [
+     0,
+     0,
+     1360,
+     532
+    ]
+   },
+   {
+    "id": "47b",
+    "file": "matthew_gels_2/images/208.tif",
+    "box": [
+     0,
+     532,
+     1360,
+     1024
+    ]
+   },
+   {
+    "id": "48",
+    "file": "matthew_gels_2/images/13.tif",
+    "box": [
+     0,
+     0,
+     1360,
+     1024
+    ]
+   },
+   {
+    "id": "49",
+    "file": "matthew_gels_2/images/14.tif",
+    "box": [
+     0,
+     0,
+     1360,
+     1024
+    ]
+   },
+   {
+    "id": "50",
+    "file": "matthew_gels_2/images/15.png",
+    "box": [
+     0,
+     0,
+     1389,
+     1111
+    ]
+   },
+   {
+    "id": "52",
+    "file": "matthew_gels_2/images/17.png",
+    "box": [
+     0,
+     0,
+     1389,
+     1111
+    ]
+   },
+   {
+    "id": "54",
+    "file": "matthew_gels_2/images/43.tif",
+    "box": [
+     0,
+     0,
+     1360,
+     1024
+    ]
+   },
+   {
+    "id": "56",
+    "file": "matthew_gels_2/val_images/45.tif",
+    "box": [
+     0,
+     0,
+     1360,
+     1024
+    ]
+   },
+   {
+    "id": "57",
+    "file": "matthew_gels_2/test_images/176.tif",
+    "box": [
+     0,
+     0,
+     1360,
+     1024
+    ]
+   },
+   {
+    "id": "58",
+    "file": "matthew_gels_2/images/19.png",
+    "box": [
+     0,
+     0,
+     1353,
+     1082
+    ]
+   },
+   {
+    "id": "60",
+    "file": "nathan_gels/images/UVP02153June242019.jpg",
+    "box": [
+     0,
+     0,
+     1360,
+     1024
+    ]
+   },
+   {
+    "id": "61",
+    "file": "nathan_gels/images/UVP02017May282019_inverted.tif",
+    "box": [
+     0,
+     0,
+     1360,
+     1024
+    ]
+   },
+   {
+    "id": "62",
+    "file": "nathan_gels/images/UVP01966May222019.jpg",
+    "box": [
+     0,
+     0,
+     1360,
+     1024
+    ]
+   },
+   {
+    "id": "64",
+    "file": "nathan_gels/images/UVP01954May202019.jpg",
+    "box": [
+     0,
+     0,
+     1360,
+     1024
+    ]
+   },
+   {
+    "id": "65",
+    "file": "nathan_gels/images/UVP01945May172019.jpg",
+    "box": [
+     0,
+     0,
+     1360,
+     1024
+    ]
+   },
+   {
+    "id": "67",
+    "file": "nathan_gels/images/UVP01950May172019.jpg",
+    "box": [
+     0,
+     0,
+     1360,
+     1024
+    ]
+   },
+   {
+    "id": "70",
+    "file": "nathan_gels/test_images/UVP01947May172019.jpg",
+    "box": [
+     0,
+     0,
+     1360,
+     1024
+    ]
+   },
+   {
+    "id": "73",
+    "file": "nathan_gels/images/UVP01971May232019.jpg",
+    "box": [
+     0,
+     0,
+     1360,
+     1024
+    ]
+   },
+   {
+    "id": "75",
+    "file": "nathan_gels/images/UVP02164June262019.jpg",
+    "box": [
+     0,
+     0,
+     1360,
+     1024
+    ]
+   },
+   {
+    "id": "76",
+    "file": "nathan_gels/images/UVP02165June262019.jpg",
+    "box": [
+     0,
+     0,
+     1360,
+     1024
+    ]
+   },
+   {
+    "id": "78",
+    "file": "nathan_gels/images/UVP01957May212019_inverted.tif",
+    "box": [
+     0,
+     0,
+     1360,
+     1024
+    ]
+   },
+   {
+    "id": "82L",
+    "file": "stella_gels_for_finetuning/images/8.tif",
+    "box": [
+     0,
+     0,
+     2680,
+     2000
+    ]
+   },
+   {
+    "id": "82R",
+    "file": "stella_gels_for_finetuning/images/8.tif",
+    "box": [
+     2680,
+     0,
+     4000,
+     2000
+    ]
+   },
+   {
+    "id": "83",
+    "file": "stella_gels_for_finetuning/val_images/v_0.tif",
+    "box": [
+     0,
+     0,
+     2000,
+     1500
+    ]
+   },
+   {
+    "id": "84",
+    "file": "stella_gels_for_finetuning/images/3.tif",
+    "box": [
+     0,
+     0,
+     2000,
+     1500
+    ]
+   },
+   {
+    "id": "85",
+    "file": "stella_gels_for_finetuning/images/13.tif",
+    "box": [
+     0,
+     0,
+     891,
+     1088
+    ]
+   },
+   {
+    "id": "86",
+    "file": "stella_gels_for_finetuning/images/12.tif",
+    "box": [
+     0,
+     0,
+     1081,
+     598
+    ]
+   },
+   {
+    "id": "88",
+    "file": "stella_gels_for_finetuning/images/18.tif",
+    "box": [
+     0,
+     0,
+     706,
+     618
+    ]
+   },
+   {
+    "id": "89",
+    "file": "stella_gels_for_finetuning/images/11.tif",
+    "box": [
+     0,
+     0,
+     691,
+     388
+    ]
+   },
+   {
+    "id": "90",
+    "file": "stella_gels_for_finetuning/images/9.tif",
+    "box": [
+     0,
+     0,
+     2500,
+     1000
+    ]
+   },
+   {
+    "id": "91",
+    "file": "stella_gels_for_finetuning/images/15.tif",
+    "box": [
+     0,
+     0,
+     1081,
+     888
+    ]
+   },
+   {
+    "id": "92",
+    "file": "stella_gels_for_finetuning/images/17.tif",
+    "box": [
+     0,
+     0,
+     1109,
+     468
+    ]
+   },
+   {
+    "id": "93",
+    "file": "stella_gels_for_finetuning/test_images/t_1.tif",
+    "box": [
+     0,
+     0,
+     1181,
+     598
+    ]
+   },
+   {
+    "id": "87La",
+    "file": "stella_gels_for_finetuning/val_images/v_1.tif",
+    "box": [
+     0,
+     0,
+     1239,
+     879
+    ]
+   },
+   {
+    "id": "87Lb",
+    "file": "stella_gels_for_finetuning/val_images/v_1.tif",
+    "box": [
+     0,
+     879,
+     1239,
+     1598
+    ]
+   },
+   {
+    "id": "87Ra",
+    "file": "stella_gels_for_finetuning/val_images/v_1.tif",
+    "box": [
+     1239,
+     0,
+     2291,
+     703
+    ]
+   },
+   {
+    "id": "87Rb",
+    "file": "stella_gels_for_finetuning/val_images/v_1.tif",
+    "box": [
+     1239,
+     703,
+     2291,
+     1598
+    ]
+   }
+  ]
+ },
+ "labeled_gels": [
+  {
+   "id": "PMC12956281-176",
+   "kind": "rna-and-polyacrylamide",
+   "doi": "10.7554/eLife.94514",
+   "title": "Sperm motility in mice with oligo-astheno-teratozoospermia restored by in vivo injection and electroporation of naked mRNA",
+   "license": "CC BY",
+   "pmc_link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12956281/",
+   "source_file": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12956281.1/elife-94514-fig1-figsupp1-data2.zip",
+   "file_in_zip": "ChemiDoc XRS 2021-01-06 16hr 18min m cheery.jpg",
+   "source_sha256": "05a3a4bebfd425592b4cb74591db1020b3c5953aef0b67573604259581ea9c8a",
+   "lab_group": "PMC12956281"
+  },
+  {
+   "id": "PMC13600696-177",
+   "kind": "dna-agarose",
+   "doi": "10.7554/eLife.108505",
+   "title": "Region-specific mechanosensation modulates Drosophila postural control behaviour",
+   "license": "CC BY",
+   "pmc_link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13600696/",
+   "source_file": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13600696.1/elife-108505-fig6-data1.zip",
+   "file_in_zip": "Figure 6-source data 1_Panel 6A_RAW IMAGE GEL.tiff",
+   "source_sha256": "3bceb60c97ae378d50a8c8916bc5f207c4884a838f820f5114885279cdbbae44",
+   "lab_group": "PMC13600696"
+  },
+  {
+   "id": "PMC12807453-202",
+   "kind": "dna-agarose",
+   "doi": "10.7554/eLife.94524",
+   "title": "Rtf1-dependent transcriptional pausing regulates cardiogenesis",
+   "license": "CC BY",
+   "pmc_link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12807453/",
+   "source_file": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12807453.1/elife-94524-fig1-data2.zip",
+   "file_in_zip": "Figure 1 Source Data Agarose Gel.tif",
+   "source_sha256": "aa83a9777619c4722d0b0ed95bef8aa577c13498635fcd6d74a9ba24c15b20da",
+   "lab_group": "PMC12807453"
+  },
+  {
+   "id": "PMC13186564-167",
+   "kind": "stained-protein",
+   "doi": "10.7554/eLife.111131",
+   "title": "Single-domain antibody inhibitors target the coiled coil arms of the Bacillus subtilis SMC complex",
+   "license": "CC BY",
+   "pmc_link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13186564/",
+   "source_file": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13186564.1/elife-111131-fig1-figsupp1-data1.zip",
+   "file_in_zip": "Source data 1.tif",
+   "source_sha256": "367d8452f343714f31d3b1f89f516699df3d0abaca599a6e92e01e4cb4126d13",
+   "lab_group": "PMC13186564"
+  },
+  {
+   "id": "PMC11115448-59",
+   "kind": "fluorescence",
+   "doi": "10.7554/eLife.95118",
+   "title": "Human pannexin 1 channel is not phosphorylated by Src tyrosine kinase at Tyr199 and Tyr309",
+   "license": "CC BY",
+   "pmc_link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11115448/",
+   "source_file": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11115448.1/elife-95118-fig3-data8.zip",
+   "file_in_zip": "Figure3BC_fluorescence.tif",
+   "source_sha256": "97f718ace61571795358f8bf5b820567c4ba2009070bf6f392f7538111c8145c",
+   "lab_group": "PMC11115448"
+  },
+  {
+   "id": "PMC11115448-61",
+   "kind": "fluorescence",
+   "doi": "10.7554/eLife.95118",
+   "title": "Human pannexin 1 channel is not phosphorylated by Src tyrosine kinase at Tyr199 and Tyr309",
+   "license": "CC BY",
+   "pmc_link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11115448/",
+   "source_file": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11115448.1/elife-95118-fig4-data2.zip",
+   "file_in_zip": "Figure4A_fluorescence.tif",
+   "source_sha256": "16c461acf38b2c93dae60cafd832743dd0fe71f5a39340b0b29651c37bb03a9a",
+   "lab_group": "PMC11115448"
+  },
+  {
+   "id": "PMC11115448-62",
+   "kind": "fluorescence",
+   "doi": "10.7554/eLife.95118",
+   "title": "Human pannexin 1 channel is not phosphorylated by Src tyrosine kinase at Tyr199 and Tyr309",
+   "license": "CC BY",
+   "pmc_link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11115448/",
+   "source_file": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11115448.1/elife-95118-fig4-data5.zip",
+   "file_in_zip": "Figure4B_fluorescence.tif",
+   "source_sha256": "e0e5f4503666021e85fafb08b43c2c51fde493128649e30b0f7a4a3bc6b9690d",
+   "lab_group": "PMC11115448"
+  },
+  {
+   "id": "PMC11115448-66",
+   "kind": "fluorescence",
+   "doi": "10.7554/eLife.95118",
+   "title": "Human pannexin 1 channel is not phosphorylated by Src tyrosine kinase at Tyr199 and Tyr309",
+   "license": "CC BY",
+   "pmc_link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11115448/",
+   "source_file": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11115448.1/elife-95118-fig5-data2.zip",
+   "file_in_zip": "Figure5A.tif",
+   "source_sha256": "680bc32a91d9dda427ec8fb2b27b7b69c64139fdc29ef3bae9aa84250a26454f",
+   "lab_group": "PMC11115448"
+  },
+  {
+   "id": "PMC11115448-67",
+   "kind": "fluorescence",
+   "doi": "10.7554/eLife.95118",
+   "title": "Human pannexin 1 channel is not phosphorylated by Src tyrosine kinase at Tyr199 and Tyr309",
+   "license": "CC BY",
+   "pmc_link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11115448/",
+   "source_file": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11115448.1/elife-95118-fig5-data3.zip",
+   "file_in_zip": "Figure5B.tif",
+   "source_sha256": "c16a0f37a7ea1e55debb899a821d654d2d0d54719185db1f0b0c97da70f9a1de",
+   "lab_group": "PMC11115448"
+  },
+  {
+   "id": "PMC11115448-68",
+   "kind": "fluorescence",
+   "doi": "10.7554/eLife.95118",
+   "title": "Human pannexin 1 channel is not phosphorylated by Src tyrosine kinase at Tyr199 and Tyr309",
+   "license": "CC BY",
+   "pmc_link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11115448/",
+   "source_file": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11115448.1/elife-95118-fig6-data2.zip",
+   "file_in_zip": "Figure6A.tif",
+   "source_sha256": "f5ccdb283aafa296910e8ac8b5844bdd39c0c494845e6ab46d635d9d9d43c225",
+   "lab_group": "PMC11115448"
+  },
+  {
+   "id": "PMC11115448-69",
+   "kind": "fluorescence",
+   "doi": "10.7554/eLife.95118",
+   "title": "Human pannexin 1 channel is not phosphorylated by Src tyrosine kinase at Tyr199 and Tyr309",
+   "license": "CC BY",
+   "pmc_link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11115448/",
+   "source_file": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11115448.1/elife-95118-fig6-data5.zip",
+   "file_in_zip": "Figure6B_fluorescence.tif",
+   "source_sha256": "492b3d4f93e4bd1275de1da5cfa6bc0327c37017f00fe65873037e7badc16c5e",
+   "lab_group": "PMC11115448"
+  },
+  {
+   "id": "PMC11548879-401",
+   "kind": "stained-protein",
+   "doi": "10.7554/eLife.99000",
+   "title": "Heparan sulphate binding controls in vivo half-life of the HpARI protein family",
+   "license": "CC BY",
+   "pmc_link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11548879/",
+   "source_file": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11548879.1/elife-99000-fig4-data1.zip",
+   "file_in_zip": "Source data Fig 4B.jpg",
+   "source_sha256": "851a27696ca7f86a699ba127c00e40cbe4f259c722c3c9b243ce50f3c8cde5dc",
+   "lab_group": "PMC11548879"
+  },
+  {
+   "id": "PMC11548879-404",
+   "kind": "stained-protein",
+   "doi": "10.7554/eLife.99000",
+   "title": "Heparan sulphate binding controls in vivo half-life of the HpARI protein family",
+   "license": "CC BY",
+   "pmc_link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11548879/",
+   "source_file": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11548879.1/elife-99000-fig6-data1.zip",
+   "file_in_zip": "Source data Fig 6B unbound pulldown.jpg",
+   "source_sha256": "25252425a3dbb027d4be31987004af2e9626dd6b576674f7c8c15dc6bdc159ab",
+   "lab_group": "PMC11548879"
+  },
+  {
+   "id": "PMC11548879-405",
+   "kind": "rna-and-polyacrylamide",
+   "doi": "10.7554/eLife.99000",
+   "title": "Heparan sulphate binding controls in vivo half-life of the HpARI protein family",
+   "license": "CC BY",
+   "pmc_link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11548879/",
+   "source_file": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11548879.1/elife-99000-fig6-data1.zip",
+   "file_in_zip": "Source data Fig 6C.tif",
+   "source_sha256": "db19382c89a10f72a6a8e041962dee552e59fb5848c87130dffdb79edefe42da",
+   "lab_group": "PMC11548879"
+  },
+  {
+   "id": "PMC12419796-646",
+   "kind": "stained-protein",
+   "doi": "10.7554/eLife.105317",
+   "title": "Structure-guided loop grafting improves expression and stability of influenza neuraminidase for vaccine development",
+   "license": "CC BY",
+   "pmc_link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12419796/",
+   "source_file": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12419796.1/elife-105317-fig3-figsupp1-data3.zip",
+   "file_in_zip": "SDS-PAGE 1.tif",
+   "source_sha256": "bcd56bc1f87ad527d771a529aef960d5ba8ee8d451944e9208e42f52ac0049a6",
+   "lab_group": "PMC12419796"
+  },
+  {
+   "id": "PMC12419796-647",
+   "kind": "stained-protein",
+   "doi": "10.7554/eLife.105317",
+   "title": "Structure-guided loop grafting improves expression and stability of influenza neuraminidase for vaccine development",
+   "license": "CC BY",
+   "pmc_link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12419796/",
+   "source_file": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12419796.1/elife-105317-fig3-figsupp1-data3.zip",
+   "file_in_zip": "SDS-PAGE 2.tif",
+   "source_sha256": "495d9fd8de22c9eed27ab2907031400a6ae8dfc45876918156102f8d06dffb6e",
+   "lab_group": "PMC12419796"
+  },
+  {
+   "id": "PMC12419796-644",
+   "kind": "stained-protein",
+   "doi": "10.7554/eLife.105317",
+   "title": "Structure-guided loop grafting improves expression and stability of influenza neuraminidase for vaccine development",
+   "license": "CC BY",
+   "pmc_link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12419796/",
+   "source_file": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12419796.1/elife-105317-fig3-figsupp1-data3.zip",
+   "file_in_zip": "BS3 SDS-PAGE-1.tif",
+   "source_sha256": "25191372567db6d424db0e486b26f7700fc4c86a3632727e8c80510f22eb1fe8",
+   "lab_group": "PMC12419796"
+  },
+  {
+   "id": "PMC12419796-645",
+   "kind": "stained-protein",
+   "doi": "10.7554/eLife.105317",
+   "title": "Structure-guided loop grafting improves expression and stability of influenza neuraminidase for vaccine development",
+   "license": "CC BY",
+   "pmc_link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12419796/",
+   "source_file": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12419796.1/elife-105317-fig3-figsupp1-data3.zip",
+   "file_in_zip": "BS3 SDS-PAGE-2.tif",
+   "source_sha256": "3889d161cb2b5b56168c781afefafac71e3e15955062c0ff3276376afc24c89f",
+   "lab_group": "PMC12419796"
+  },
+  {
+   "id": "PMC11584181-691",
+   "kind": "stained-protein",
+   "doi": "10.7554/eLife.96353",
+   "title": "Spatiotemporal recruitment of the ubiquitin-specific protease USP8 directs endosome maturation",
+   "license": "CC BY",
+   "pmc_link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11584181/",
+   "source_file": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11584181.1/elife-96353-fig5-figsupp2-data1.zip",
+   "file_in_zip": "20200722.tif",
+   "source_sha256": "7ea0d04482b4eb387c5b73c5eae266f414cf73997a20e98893000b254855ac47",
+   "lab_group": "PMC11584181"
+  },
+  {
+   "id": "PMC12956279-819",
+   "kind": "fluorescence",
+   "doi": "10.7554/eLife.99554",
+   "title": "Intracellular expression of a fluorogenic DNA aptamer using retron Eco2",
+   "license": "CC BY",
+   "pmc_link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12956279/",
+   "source_file": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12956279.1/elife-99554-fig3-data2.zip",
+   "file_in_zip": "Figure 3 - source data 2.tif",
+   "source_sha256": "51e459d419778d4dca054fd97ecf1fb3d5ad7b55048eb2a730ceedbb7dd0aefc",
+   "lab_group": "PMC12956279"
+  },
+  {
+   "id": "PMC11706605-846",
+   "kind": "rna-and-polyacrylamide",
+   "doi": "10.7554/eLife.91168",
+   "title": "Recognition and cleavage of human tRNA methyltransferase TRMT1 by the SARS-CoV-2 main protease",
+   "license": "CC BY",
+   "pmc_link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11706605/",
+   "source_file": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11706605.1/elife-91168-fig2-figsupp1-data1.zip",
+   "file_in_zip": "Figure 2-figure supplement 1A-uncropped-gel.png",
+   "source_sha256": "1e77a979368e41a5f9601d354eb116ef0b8b10d1a03dfe4a05ad6110d202bb94",
+   "lab_group": "PMC11706605"
+  },
+  {
+   "id": "PMC11706605-847",
+   "kind": "rna-and-polyacrylamide",
+   "doi": "10.7554/eLife.91168",
+   "title": "Recognition and cleavage of human tRNA methyltransferase TRMT1 by the SARS-CoV-2 main protease",
+   "license": "CC BY",
+   "pmc_link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11706605/",
+   "source_file": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11706605.1/elife-91168-fig2-figsupp1-data1.zip",
+   "file_in_zip": "Figure 2-figure supplement 1B-uncropped-gel.png",
+   "source_sha256": "a40c3a187485a12ba0745ff6e5b24127b9c16d59cbe9ebbebc28c810ac652e03",
+   "lab_group": "PMC11706605"
+  },
+  {
+   "id": "PMC11706605-848",
+   "kind": "rna-and-polyacrylamide",
+   "doi": "10.7554/eLife.91168",
+   "title": "Recognition and cleavage of human tRNA methyltransferase TRMT1 by the SARS-CoV-2 main protease",
+   "license": "CC BY",
+   "pmc_link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11706605/",
+   "source_file": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11706605.1/elife-91168-fig2-figsupp1-data1.zip",
+   "file_in_zip": "Figure 2-figure supplement 1C-uncropped-gel.png",
+   "source_sha256": "1b60549c500fd19bc8a477886f23c8ba8c0ae807892ea7d6d9eb62576fd0871c",
+   "lab_group": "PMC11706605"
+  },
+  {
+   "id": "PMC13313686-895",
+   "kind": "dna-agarose",
+   "doi": "10.7554/eLife.109979",
+   "title": "Desert Hedgehog mediates stem Leydig cell differentiation through Ptch2/Gli1/Sf1 signaling axis",
+   "license": "CC BY",
+   "pmc_link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13313686/",
+   "source_file": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13313686.1/elife-109979-fig4-figsupp1-data1.zip",
+   "file_in_zip": "Figure 4-figure supplement 1-source data 1.png",
+   "source_sha256": "d54ac3e02f4d635641c746cc47b19f08116c5e1949c4ca9de180cf4a4c849a56",
+   "lab_group": "PMC13313686"
+  },
+  {
+   "id": "PMC13553064-899",
+   "kind": "stained-protein",
+   "doi": "10.7554/eLife.109495",
+   "title": "A simplified and highly efficient cell-free protein synthesis system for prokaryotes",
+   "license": "CC BY",
+   "pmc_link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13553064/",
+   "source_file": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13553064.1/elife-109495-fig4-figsupp1-data1.zip",
+   "file_in_zip": "Figure 4-figure supplement 1B raw.tif",
+   "source_sha256": "ceed1e52079d1eda44b5971eeae099a4b541ad515b666f1a9a0234f056521fa7",
+   "lab_group": "PMC13553064"
+  },
+  {
+   "id": "PMC13553064-900",
+   "kind": "stained-protein",
+   "doi": "10.7554/eLife.109495",
+   "title": "A simplified and highly efficient cell-free protein synthesis system for prokaryotes",
+   "license": "CC BY",
+   "pmc_link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13553064/",
+   "source_file": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13553064.1/elife-109495-fig4-figsupp1-data1.zip",
+   "file_in_zip": "Figure 4-figure supplement 1C raw.tif",
+   "source_sha256": "52e5fa2fbe7e202e6466b6f6861906e6b2876133d1dcd0089e4cde08e9a32811",
+   "lab_group": "PMC13553064"
+  },
+  {
+   "id": "PMC12700530-910",
+   "kind": "dna-agarose",
+   "doi": "10.7554/eLife.106699",
+   "title": "Degradation of LMO2 in T cell leukaemia results in collateral breakdown of transcription complex partners and causes LMO2-dependent apoptosis",
+   "license": "CC BY",
+   "pmc_link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12700530/",
+   "source_file": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12700530.1/elife-106699-fig4-figsupp2-data2.zip",
+   "file_in_zip": "RT-PCR KRAS(SYBR Safe).jpg",
+   "source_sha256": "ff34ad6ea2d1001b9823cf162fa73a4a1bac5f0fd704bcfbdd541c29c0169dc4",
+   "lab_group": "PMC12700530"
+  },
+  {
+   "id": "PMC11630813-940",
+   "kind": "dna-agarose",
+   "doi": "10.7554/eLife.102592",
+   "title": "Paracrine rescue of MYR1-deficient Toxoplasma gondii mutants reveals limitations of pooled in vivo CRISPR screens",
+   "license": "CC BY",
+   "pmc_link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11630813/",
+   "source_file": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11630813.1/elife-102592-fig1-figsupp1-data2.zip",
+   "file_in_zip": "igcuser 2024-07-30 18h23m12s(SYBR┬« Safe).tif",
+   "source_sha256": "23bddd4feaa4631e7dd0cfd4fbca9eba5ae7fa3e9cf1ea9bf3a3542bd1784655",
+   "lab_group": "PMC11630813"
+  },
+  {
+   "id": "PMC11630813-942",
+   "kind": "dna-agarose",
+   "doi": "10.7554/eLife.102592",
+   "title": "Paracrine rescue of MYR1-deficient Toxoplasma gondii mutants reveals limitations of pooled in vivo CRISPR screens",
+   "license": "CC BY",
+   "pmc_link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11630813/",
+   "source_file": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11630813.1/elife-102592-fig2-figsupp1-data2.zip",
+   "file_in_zip": "igcuser 2024-08-21 10h29m23s(SYBR┬« Safe).jpg",
+   "source_sha256": "d2f6da68f77e21984f322acc8bfd1118b2f34425a406fdd2d7cf5d4b2fb1a6fa",
+   "lab_group": "PMC11630813"
+  },
+  {
+   "id": "PMC10662946-983",
+   "kind": "dna-agarose",
+   "doi": "10.7554/eLife.89035",
+   "title": "Rapid cloning-free mutagenesis of new SARS-CoV-2 variants using a novel reverse genetics platform",
+   "license": "CC BY",
+   "pmc_link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10662946/",
+   "source_file": "https://pmc-oa-opendata.s3.amazonaws.com/PMC10662946.1/elife-89035-fig1-data1.zip",
+   "file_in_zip": "Figure 1C_gel uncropped.tif",
+   "source_sha256": "8beaaf4a42f7ff63182e9013a99d62b20daac15ce27e174a078d7f555a2104f7",
+   "lab_group": "PMC10662946"
+  },
+  {
+   "id": "PMC11517256-1037",
+   "kind": "dna-agarose",
+   "doi": "10.7554/eLife.78738",
+   "title": "Nuclear receptor corepressor 1 controls regulatory T cell subset differentiation and effector function",
+   "license": "CC BY",
+   "pmc_link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11517256/",
+   "source_file": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11517256.1/elife-78738-fig3-figsupp1-data1.tiff",
+   "file_in_zip": "elife-78738-fig3-figsupp1-data1.tiff",
+   "source_sha256": "d7ca1455e82e38929958cb50cf0fa20b5f876e052aa52fe69c1ef603bfb498a9",
+   "lab_group": "PMC11517256"
+  },
+  {
+   "id": "PMC10382156-1055",
+   "kind": "dna-agarose",
+   "doi": "10.7554/eLife.87672",
+   "title": "Heterogeneous non-canonical nucleosomes predominate in yeast cells in situ",
+   "license": "CC BY",
+   "pmc_link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10382156/",
+   "source_file": "https://pmc-oa-opendata.s3.amazonaws.com/PMC10382156.1/elife-87672-fig3-figsupp2-data1.zip",
+   "file_in_zip": "Figure 3-Figure Supplement 2-Source Data 1-Raw.tif",
+   "source_sha256": "fbce787ad5c80dc2411afc92b7104fdc31b862c7a11a5f3a9eeacd62944cc073",
+   "lab_group": "PMC10382156"
+  },
+  {
+   "id": "PMC10382156-1057",
+   "kind": "dna-agarose",
+   "doi": "10.7554/eLife.87672",
+   "title": "Heterogeneous non-canonical nucleosomes predominate in yeast cells in situ",
+   "license": "CC BY",
+   "pmc_link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10382156/",
+   "source_file": "https://pmc-oa-opendata.s3.amazonaws.com/PMC10382156.1/elife-87672-fig3-figsupp2-data6.zip",
+   "file_in_zip": "Figure 3-Figure Supplement 2-Source Data 6-Raw.tif",
+   "source_sha256": "ef3709434bc6dd2242b299303c93a43f58c2b2fc2ca3c6bdaa1f278fc791a2d4",
+   "lab_group": "PMC10382156"
+  },
+  {
+   "id": "PMC10382156-1060",
+   "kind": "dna-agarose",
+   "doi": "10.7554/eLife.87672",
+   "title": "Heterogeneous non-canonical nucleosomes predominate in yeast cells in situ",
+   "license": "CC BY",
+   "pmc_link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10382156/",
+   "source_file": "https://pmc-oa-opendata.s3.amazonaws.com/PMC10382156.1/elife-87672-fig4-figsupp7-data1.zip",
+   "file_in_zip": "Figure 4-Figure Supplement 7-Source Data 1-Raw.tif",
+   "source_sha256": "5708ad85d041483e508b67e8a1410cb97b9b800bab7d6d038c8970c1936b691e",
+   "lab_group": "PMC10382156"
+  },
+  {
+   "id": "PMC9427114-1084",
+   "kind": "dna-agarose",
+   "doi": "10.7554/eLife.71358",
+   "title": "Circadian oscillations in Trichoderma atroviride and the role of core clock components in secondary metabolism, development, and mycoparasitism against the phytopathogen Botrytis cinerea",
+   "license": "CC BY",
+   "pmc_link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9427114/",
+   "source_file": "https://pmc-oa-opendata.s3.amazonaws.com/PMC9427114.1/elife-71358-fig3-figsupp3-data3.jpg",
+   "file_in_zip": "elife-71358-fig3-figsupp3-data3.jpg",
+   "source_sha256": "6e2300c8917c80a204a8bf97dc593a012c5323c1f8237eff496bb0b5d41aa714",
+   "lab_group": "PMC9427114"
+  },
+  {
+   "id": "PMC10219651-1093",
+   "kind": "dna-agarose",
+   "doi": "10.7554/eLife.84491",
+   "title": "The Plasmodium falciparum apicoplast cysteine desulfurase provides sulfur for both iron-sulfur cluster assembly and tRNA modification",
+   "license": "CC BY",
+   "pmc_link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10219651/",
+   "source_file": "https://pmc-oa-opendata.s3.amazonaws.com/PMC10219651.1/elife-84491-fig1-data1.zip",
+   "file_in_zip": "Figure-1(B)_bottom.tif",
+   "source_sha256": "5591c356226ab2ed5634784cfa41e8ae538f8a3222fdc6d609eb8ce974c673e8",
+   "lab_group": "PMC10219651"
+  },
+  {
+   "id": "PMC10219651-1096",
+   "kind": "dna-agarose",
+   "doi": "10.7554/eLife.84491",
+   "title": "The Plasmodium falciparum apicoplast cysteine desulfurase provides sulfur for both iron-sulfur cluster assembly and tRNA modification",
+   "license": "CC BY",
+   "pmc_link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10219651/",
+   "source_file": "https://pmc-oa-opendata.s3.amazonaws.com/PMC10219651.1/elife-84491-fig1-data1.zip",
+   "file_in_zip": "Figure-1(C)_right.jpg",
+   "source_sha256": "8d093ca8583d75edca6ff02bc7c70197150f8e62f6582d1cfe8527ca542e6857",
+   "lab_group": "PMC10219651"
+  },
+  {
+   "id": "PMC11893102-693",
+   "kind": "stained-protein",
+   "doi": "10.7554/eLife.101125",
+   "title": "Amidase and lysozyme dual functions in TseP reveal a new family of chimeric effectors in the type VI secretion system",
+   "license": "CC BY",
+   "pmc_link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11893102/",
+   "source_file": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11893102.1/elife-101125-fig1-figsupp1-data1.zip",
+   "file_in_zip": "Figure 1-figure supplement 1.jpg",
+   "source_sha256": "a9f2d0b9d27799568ea3dc6299bc1f60534af5248eb209d29b5c75c534d2b4c4",
+   "lab_group": "PMC11893102"
+  },
+  {
+   "id": "PMC10959531-737",
+   "kind": "stained-protein",
+   "doi": "10.7554/eLife.91040",
+   "title": "Purine nucleosides replace cAMP in allosteric regulation of PKA in trypanosomatid pathogens",
+   "license": "CC BY",
+   "pmc_link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10959531/",
+   "source_file": "https://pmc-oa-opendata.s3.amazonaws.com/PMC10959531.1/elife-91040-fig1-figsupp2-data1.zip",
+   "file_in_zip": "Figure 1-figure supplement 2-source data 1.tiff",
+   "source_sha256": "59a4eb4570e0ef338dfb86b4758792c17f429ff30ea43e9d6e7264b37eebe2a3",
+   "lab_group": "PMC10959531"
+  },
+  {
+   "id": "PMC11065422-750",
+   "kind": "stained-protein",
+   "doi": "10.7554/eLife.89424",
+   "title": "Septin 7 interacts with Numb to preserve sarcomere structural organization and muscle contractile function",
+   "license": "CC BY",
+   "pmc_link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11065422/",
+   "source_file": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11065422.1/elife-89424-fig5-data3.pdf",
+   "file_in_zip": "elife-89424-fig5-data3.pdf",
+   "source_sha256": "1f5c94857ed37e053f49e842e754e32bd9c04d572fca7fa6fafe4bdb6eec5a2e",
+   "lab_group": "PMC11065422"
+  },
+  {
+   "id": "PMC11268884-710",
+   "kind": "stained-protein",
+   "doi": "10.7554/eLife.95328",
+   "title": "Targeting plasmid-encoded proteins that contain immunoglobulin-like domains to combat antimicrobial resistance",
+   "license": "CC BY",
+   "pmc_link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11268884/",
+   "source_file": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11268884.1/elife-95328-fig8-data1.zip",
+   "file_in_zip": "Figure 8-source data 1.tif",
+   "source_sha256": "72a185c2b3f11001d3a0b8170d96305f6b8dbf4efaba82b3ca516e972c155431",
+   "lab_group": "PMC11268884"
+  },
+  {
+   "id": "PMC11548879-403",
+   "kind": "stained-protein",
+   "doi": "10.7554/eLife.99000",
+   "title": "Heparan sulphate binding controls in vivo half-life of the HpARI protein family",
+   "license": "CC BY",
+   "pmc_link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11548879/",
+   "source_file": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11548879.1/elife-99000-fig6-data1.zip",
+   "file_in_zip": "Source data Fig 6B input.jpg",
+   "source_sha256": "0346210984fcef018e6dbb2bb1a84fe2e853aa4de31f5ae8d368fe657ff09174",
+   "lab_group": "PMC11548879"
+  },
+  {
+   "id": "PMC12208663-573",
+   "kind": "stained-protein",
+   "doi": "10.7554/eLife.104461",
+   "title": "Tissue-specific responses to TFAM and mtDNA copy number manipulation in prematurely ageing mice",
+   "license": "CC BY",
+   "pmc_link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12208663/",
+   "source_file": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12208663.1/elife-104461-fig5-data3.zip",
+   "file_in_zip": "COMPLEX I.tiff",
+   "source_sha256": "db676edb0e0109a33efb3a7c7ae56fe1d0a4befa9e8b0bc620aaacb08f2567c9",
+   "lab_group": "PMC12208663"
+  },
+  {
+   "id": "PMC10219651-1094",
+   "kind": "dna-agarose",
+   "doi": "10.7554/eLife.84491",
+   "title": "The Plasmodium falciparum apicoplast cysteine desulfurase provides sulfur for both iron-sulfur cluster assembly and tRNA modification",
+   "license": "CC BY",
+   "pmc_link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10219651/",
+   "source_file": "https://pmc-oa-opendata.s3.amazonaws.com/PMC10219651.1/elife-84491-fig1-data1.zip",
+   "file_in_zip": "Figure-1(B)_top.jpg",
+   "source_sha256": "0dac8a383102e9149c175b265632e10f1fc7d140f90bd9db8d0bdf867275c787",
+   "lab_group": "PMC10219651"
+  },
+  {
+   "id": "PMC12975130-961",
+   "kind": "dna-agarose",
+   "doi": "10.7554/eLife.106846",
+   "title": "EPB41L4A-AS1 long noncoding RNA acts in both cis- and trans-acting transcriptional regulation and controls nucleolar biology",
+   "license": "CC BY",
+   "pmc_link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12975130/",
+   "source_file": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12975130.1/elife-106846-fig6-data2.zip",
+   "file_in_zip": "18S MACP digestion.tif",
+   "source_sha256": "f7a7cc660f2eb1f6c64b309f2207acbcef9378f89a6b86f30b24c464c96fcebd",
+   "lab_group": "PMC12975130"
+  },
+  {
+   "id": "PMC12208663-574",
+   "kind": "stained-protein",
+   "doi": "10.7554/eLife.104461",
+   "title": "Tissue-specific responses to TFAM and mtDNA copy number manipulation in prematurely ageing mice",
+   "license": "CC BY",
+   "pmc_link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12208663/",
+   "source_file": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12208663.1/elife-104461-fig5-data3.zip",
+   "file_in_zip": "COMPLEX IV.tiff",
+   "source_sha256": "a85857d365a62d8958039d8847f477f91d98fecd44d910879870c0b02ad5a4e8",
+   "lab_group": "PMC12208663"
+  },
+  {
+   "id": "PMC12289311-1421",
+   "kind": "northern",
+   "doi": "10.7554/eLife.104295",
+   "title": "Meioc-Piwil1 complexes regulate rRNA transcription for differentiation of spermatogonial stem cells",
+   "license": "CC BY",
+   "pmc_link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12289311/",
+   "source_file": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12289311.1/elife-104295-fig2-data1.zip",
+   "file_in_zip": "The original file of 5'ETS.tif",
+   "source_sha256": "6150b4fae6c6a892c03bde228dbe22b64ece570141a1db50bf20f413fcb2680c",
+   "lab_group": "PMC12289311"
+  },
+  {
+   "id": "PMC12289311-1422",
+   "kind": "northern",
+   "doi": "10.7554/eLife.104295",
+   "title": "Meioc-Piwil1 complexes regulate rRNA transcription for differentiation of spermatogonial stem cells",
+   "license": "CC BY",
+   "pmc_link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12289311/",
+   "source_file": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12289311.1/elife-104295-fig2-data1.zip",
+   "file_in_zip": "The original file of 7SL.tif",
+   "source_sha256": "a5bbf513e4dcd98e9fa861ba135e46200d47a353abdb079b7209dbe4c57b58b4",
+   "lab_group": "PMC12289311"
+  },
+  {
+   "id": "PMC12289311-1423",
+   "kind": "northern",
+   "doi": "10.7554/eLife.104295",
+   "title": "Meioc-Piwil1 complexes regulate rRNA transcription for differentiation of spermatogonial stem cells",
+   "license": "CC BY",
+   "pmc_link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12289311/",
+   "source_file": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12289311.1/elife-104295-fig2-data1.zip",
+   "file_in_zip": "The original file of ITS.tif",
+   "source_sha256": "8b7fb0e03f0496c5ffbfa7e72df6a1d841923636a77bced78413093255c07037",
+   "lab_group": "PMC12289311"
+  },
+  {
+   "id": "PMC11537486-1329",
+   "kind": "northern",
+   "doi": "10.7554/eLife.95314",
+   "title": "Molecular basis of neurodegeneration in a mouse model of Polr3-related disease",
+   "license": "CC BY",
+   "pmc_link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11537486/",
+   "source_file": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11537486.1/elife-95314-fig3-data2.zip",
+   "file_in_zip": "tam_75 Ca 7SL.tif",
+   "source_sha256": "cb0cee9cc37a355f684113770c00d3d792ddf1b15144844e8eaec0c8264de84e",
+   "lab_group": "PMC11537486"
+  },
+  {
+   "id": "PMC11537486-1330",
+   "kind": "northern",
+   "doi": "10.7554/eLife.95314",
+   "title": "Molecular basis of neurodegeneration in a mouse model of Polr3-related disease",
+   "license": "CC BY",
+   "pmc_link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11537486/",
+   "source_file": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11537486.1/elife-95314-fig3-data2.zip",
+   "file_in_zip": "tam_75 Ca pretRNAIle.tif",
+   "source_sha256": "3c475765a09d8813e83a496fda26ffc6444a7ffff2df3d4a4bb84af61f7b053c",
+   "lab_group": "PMC11537486"
+  },
+  {
+   "id": "PMC11537486-1333",
+   "kind": "northern",
+   "doi": "10.7554/eLife.95314",
+   "title": "Molecular basis of neurodegeneration in a mouse model of Polr3-related disease",
+   "license": "CC BY",
+   "pmc_link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11537486/",
+   "source_file": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11537486.1/elife-95314-fig3-data2.zip",
+   "file_in_zip": "tam_75 Ca tRNAHis.tif",
+   "source_sha256": "ae88b8aa3247433f024c7098f7fdf956edb3e08372c2b6642e5df5bc94acc25f",
+   "lab_group": "PMC11537486"
+  },
+  {
+   "id": "PMC11537486-1334",
+   "kind": "northern",
+   "doi": "10.7554/eLife.95314",
+   "title": "Molecular basis of neurodegeneration in a mouse model of Polr3-related disease",
+   "license": "CC BY",
+   "pmc_link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11537486/",
+   "source_file": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11537486.1/elife-95314-fig3-data2.zip",
+   "file_in_zip": "tam_75 Ca tRNAiMet.tif",
+   "source_sha256": "3361bc26e9d1c642ae00b56484e4a76e756ffa14b6ef6f836493672b4b5aeec8",
+   "lab_group": "PMC11537486"
+  },
+  {
+   "id": "PMC12240584-1400",
+   "kind": "rna-and-polyacrylamide",
+   "doi": "10.7554/eLife.100152",
+   "title": "Prebiotic gas flow environment enables isothermal nucleic acid replication",
+   "license": "CC BY",
+   "pmc_link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12240584/",
+   "source_file": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12240584.1/elife-100152-fig4-data1.zip",
+   "file_in_zip": "Figure 4 b)- Lane 1-4.tif",
+   "source_sha256": "f8737cc9c55971b4794754eb55c3bfe9681cef13ffb69e5b302c453d73cbad45",
+   "lab_group": "PMC12240584"
+  },
+  {
+   "id": "PMC12240584-1401",
+   "kind": "rna-and-polyacrylamide",
+   "doi": "10.7554/eLife.100152",
+   "title": "Prebiotic gas flow environment enables isothermal nucleic acid replication",
+   "license": "CC BY",
+   "pmc_link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12240584/",
+   "source_file": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12240584.1/elife-100152-fig4-data1.zip",
+   "file_in_zip": "Figure 4 b)- Lane 5-6.tif",
+   "source_sha256": "6bb563f1777ca540d3ea58a41dd53d429ee5a4a649995ed570e72cbf3fa96378",
+   "lab_group": "PMC12240584"
+  },
+  {
+   "id": "PMC12240584-1402",
+   "kind": "rna-and-polyacrylamide",
+   "doi": "10.7554/eLife.100152",
+   "title": "Prebiotic gas flow environment enables isothermal nucleic acid replication",
+   "license": "CC BY",
+   "pmc_link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12240584/",
+   "source_file": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12240584.1/elife-100152-fig4-data1.zip",
+   "file_in_zip": "Figure 4 b)- Lane 7.tif",
+   "source_sha256": "a27329ff59328c79df8e3b871f6edb8ad4c8730bf9a941f9887c9667abbb5596",
+   "lab_group": "PMC12240584"
+  },
+  {
+   "id": "PMC11723585-1378",
+   "kind": "fluorescence",
+   "doi": "10.7554/eLife.92979",
+   "title": "Surprising features of nuclear receptor interaction networks revealed by live-cell single-molecule imaging",
+   "license": "CC BY",
+   "pmc_link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11723585/",
+   "source_file": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11723585.1/elife-92979-fig2-figsupp2-data4.zip",
+   "file_in_zip": "Original uncropped image showing SNAP fluorescent signal for Figure2-figuresupplement2C_Gel2.tif",
+   "source_sha256": "c248b68ef413971f89816abb24b1df933d76623a9d4732f1ffab977db43cc4ba",
+   "lab_group": "PMC11723585"
+  },
+  {
+   "id": "PMC13278734-1499",
+   "kind": "fluorescence",
+   "doi": "10.7554/eLife.109916",
+   "title": "Single-step in vitro reconstitution of the Escherichia coli ribosome mediated by two GTPase factors, EngA and ObgE",
+   "license": "CC BY",
+   "pmc_link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13278734/",
+   "source_file": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13278734.1/elife-109916-fig7-data1.zip",
+   "file_in_zip": "Figure7-SourceData1.tif",
+   "source_sha256": "8327165cf27ff4adf42fc83d1c8d25f60a7d95e49136ac10822cf3ce20dc3867",
+   "lab_group": "PMC13278734"
+  },
+  {
+   "id": "PMC11132683-1257",
+   "kind": "stained-protein",
+   "doi": "10.7554/eLife.91930",
+   "title": "ESAT-6 undergoes self-association at phagosomal pH and an ESAT-6-specific nanobody restricts M. tuberculosis growth in macrophages",
+   "license": "CC BY",
+   "pmc_link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11132683/",
+   "source_file": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11132683.1/elife-91930-fig2-data1.zip",
+   "file_in_zip": "Figure 2 - source data 1A.jpg",
+   "source_sha256": "2b557ea2b519744057c49c62a713ae6989868773cc4a3404439905a428541899",
+   "lab_group": "PMC11132683"
+  },
+  {
+   "id": "PMC11820137-1383",
+   "kind": "stained-protein",
+   "doi": "10.7554/eLife.98152",
+   "title": "SERBP1 interacts with PARP1 and is present in PARylation-dependent protein complexes regulating splicing, cell division, and ribosome biogenesis",
+   "license": "CC BY",
+   "pmc_link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11820137/",
+   "source_file": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11820137.1/elife-98152-fig1-figsupp1-data2.zip",
+   "file_in_zip": "Protein gel 1.tif",
+   "source_sha256": "dedeb2b35e9996d6ff50ce5aea91d49d7c0a6a4faab856690551724852bad7a3",
+   "lab_group": "PMC11820137"
+  },
+  {
+   "id": "PMC11820137-1384",
+   "kind": "stained-protein",
+   "doi": "10.7554/eLife.98152",
+   "title": "SERBP1 interacts with PARP1 and is present in PARylation-dependent protein complexes regulating splicing, cell division, and ribosome biogenesis",
+   "license": "CC BY",
+   "pmc_link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11820137/",
+   "source_file": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11820137.1/elife-98152-fig1-figsupp1-data2.zip",
+   "file_in_zip": "Protein gel 2.tif",
+   "source_sha256": "762a0229aafc3886133f662a8b412bcf60a965ccd85c88e023f01c58a2fa8dc4",
+   "lab_group": "PMC11820137"
+  },
+  {
+   "id": "PMC9897726-1635",
+   "kind": "stained-protein",
+   "doi": "10.7554/eLife.82595",
+   "title": "Host-microbiome metabolism of a plant toxin in bees",
+   "license": "CC BY",
+   "pmc_link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9897726/",
+   "source_file": "https://pmc-oa-opendata.s3.amazonaws.com/PMC9897726.1/elife-82595-fig4-data1.zip",
+   "file_in_zip": "Figure_4 - source data 2.tif",
+   "source_sha256": "f443455cb5301bcfd00a737dcada559d2c3a1c0a45df7da9ce00f8563b1b91c1",
+   "lab_group": "PMC9897726"
+  },
+  {
+   "id": "PMC10554743-1176",
+   "kind": "stained-protein",
+   "doi": "10.7554/eLife.81362",
+   "title": "Dissecting the phase separation and oligomerization activities of the carboxysome positioning protein McdB",
+   "license": "CC BY",
+   "pmc_link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10554743/",
+   "source_file": "https://pmc-oa-opendata.s3.amazonaws.com/PMC10554743.1/elife-81362-fig4-data1.zip",
+   "file_in_zip": "Figure 4-source data 1.tif",
+   "source_sha256": "95495360dfe917c9b3c191cdc5f7a9ec36587cf8ce3e3394f1e907bdad616d47",
+   "lab_group": "PMC10554743"
+  },
+  {
+   "id": "PMC10554743-1178",
+   "kind": "stained-protein",
+   "doi": "10.7554/eLife.81362",
+   "title": "Dissecting the phase separation and oligomerization activities of the carboxysome positioning protein McdB",
+   "license": "CC BY",
+   "pmc_link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10554743/",
+   "source_file": "https://pmc-oa-opendata.s3.amazonaws.com/PMC10554743.1/elife-81362-fig5-data1.zip",
+   "file_in_zip": "Figure 5-source data 1.tif",
+   "source_sha256": "61fa0da34aef085b1c9a094eed2100f836cd0f1787d033ab58ee2d67d943df6c",
+   "lab_group": "PMC10554743"
+  },
+  {
+   "id": "PMC10554743-1180",
+   "kind": "stained-protein",
+   "doi": "10.7554/eLife.81362",
+   "title": "Dissecting the phase separation and oligomerization activities of the carboxysome positioning protein McdB",
+   "license": "CC BY",
+   "pmc_link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10554743/",
+   "source_file": "https://pmc-oa-opendata.s3.amazonaws.com/PMC10554743.1/elife-81362-fig5-data2.zip",
+   "file_in_zip": "Figure 5-source data 2.tif",
+   "source_sha256": "dac4db2e7e8411651c384a09583ac8385e1ada7ba2d01d4a112019525b640d99",
+   "lab_group": "PMC10554743"
+  },
+  {
+   "id": "PMC10049205-1134",
+   "kind": "stained-protein",
+   "doi": "10.7554/eLife.82431",
+   "title": "Cryo-EM structures of an LRRC8 chimera with native functional properties reveal heptameric assembly",
+   "license": "CC BY",
+   "pmc_link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10049205/",
+   "source_file": "https://pmc-oa-opendata.s3.amazonaws.com/PMC10049205.1/elife-82431-fig1-figsupp1-data2.zip",
+   "file_in_zip": "Supp_Fig_1e_source.tif",
+   "source_sha256": "bfa32dd5299d8d5d6dda6b770e991774256e6d1b52deafac4bea79af863255d0",
+   "lab_group": "PMC10049205"
+  },
+  {
+   "id": "PMC11509673-1308",
+   "kind": "stained-protein",
+   "doi": "10.7554/eLife.100083",
+   "title": "One N-glycan regulates natural killer cell antibody-dependent cell-mediated cytotoxicity and modulates Fc γ receptor IIIa/CD16a structure",
+   "license": "CC BY",
+   "pmc_link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11509673/",
+   "source_file": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11509673.1/elife-100083-fig2-figsupp1-data1.zip",
+   "file_in_zip": "Figure S2 source data 1.pdf",
+   "source_sha256": "ad84a6c703b612a44318b42d7d6230013d4932d613a65a233b73b8ae1bc0af91",
+   "lab_group": "PMC11509673"
+  },
+  {
+   "id": "PMC11594527-1369",
+   "kind": "stained-protein",
+   "doi": "10.7554/eLife.98266",
+   "title": "Dimer-monomer transition defines a hyper-thermostable peptidoglycan hydrolase mined from bacterial proteome by lysin-derived antimicrobial peptide-primed screening",
+   "license": "CC BY",
+   "pmc_link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11594527/",
+   "source_file": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11594527.1/elife-98266-fig2-figsupp1-data2.zip",
+   "file_in_zip": "Figure 2-figure supplement 1-source data 2.jpg",
+   "source_sha256": "0dbc8f55071a0d048e865568ce9f5cd462b196c92902ecb2d2f2a09beda6280c",
+   "lab_group": "PMC11594527"
+  },
+  {
+   "id": "PMC12435895-1424",
+   "kind": "stained-protein",
+   "doi": "10.7554/eLife.95557",
+   "title": "Crosslinking by ZapD drives the assembly of short FtsZ filaments into toroidal structures in solution",
+   "license": "CC BY",
+   "pmc_link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12435895/",
+   "source_file": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12435895.1/elife-95557-fig1-figsupp5-data1.zip",
+   "file_in_zip": "Gel5.jpg",
+   "source_sha256": "4fc4f1d76f32ac94352eea2cdf6ece0d0dfa0f28112dcff87ecd79ae9229e70d",
+   "lab_group": "PMC12435895"
+  },
+  {
+   "id": "PMC12435895-1426",
+   "kind": "stained-protein",
+   "doi": "10.7554/eLife.95557",
+   "title": "Crosslinking by ZapD drives the assembly of short FtsZ filaments into toroidal structures in solution",
+   "license": "CC BY",
+   "pmc_link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12435895/",
+   "source_file": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12435895.1/elife-95557-fig1-figsupp5-data1.zip",
+   "file_in_zip": "Gel1-2.jpg",
+   "source_sha256": "f4f010a19c55f9545840a0c9407d63473862a1c82dfa79396c7a9cacb9e3dc95",
+   "lab_group": "PMC12435895"
+  },
+  {
+   "id": "PMC12435895-1427",
+   "kind": "stained-protein",
+   "doi": "10.7554/eLife.95557",
+   "title": "Crosslinking by ZapD drives the assembly of short FtsZ filaments into toroidal structures in solution",
+   "license": "CC BY",
+   "pmc_link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12435895/",
+   "source_file": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12435895.1/elife-95557-fig1-figsupp5-data1.zip",
+   "file_in_zip": "Gel2.jpg",
+   "source_sha256": "5f1ff4787a024d9af1c9c18dbc3a2653086e452f79c8a04323b17210de590114",
+   "lab_group": "PMC12435895"
+  },
+  {
+   "id": "PMC12435895-1428",
+   "kind": "stained-protein",
+   "doi": "10.7554/eLife.95557",
+   "title": "Crosslinking by ZapD drives the assembly of short FtsZ filaments into toroidal structures in solution",
+   "license": "CC BY",
+   "pmc_link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12435895/",
+   "source_file": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12435895.1/elife-95557-fig1-figsupp5-data1.zip",
+   "file_in_zip": "Gel3.jpg",
+   "source_sha256": "9e78c62ad44227cd8170f3d8335b96484801ec3530e97ebdb914208658ae9ce8",
+   "lab_group": "PMC12435895"
+  },
+  {
+   "id": "PMC12435895-1429",
+   "kind": "stained-protein",
+   "doi": "10.7554/eLife.95557",
+   "title": "Crosslinking by ZapD drives the assembly of short FtsZ filaments into toroidal structures in solution",
+   "license": "CC BY",
+   "pmc_link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12435895/",
+   "source_file": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12435895.1/elife-95557-fig1-figsupp5-data1.zip",
+   "file_in_zip": "Gel4.jpg",
+   "source_sha256": "8d925e5fb92b38a3ffa0aff5b02e23227051c1e996cabe4343896a7c4ec40cb5",
+   "lab_group": "PMC12435895"
+  },
+  {
+   "id": "PMC8313231-1529",
+   "kind": "stained-protein",
+   "doi": "10.7554/eLife.67294",
+   "title": "The GNU subunit of PNG kinase, the developmental regulator of mRNA translation, binds BIC-C to localize to RNP granules",
+   "license": "CC BY",
+   "pmc_link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8313231/",
+   "source_file": "https://pmc-oa-opendata.s3.amazonaws.com/PMC8313231.1/elife-67294-fig2-data4.zip",
+   "file_in_zip": "Figure 2E-Source data 1 coomassie_small.tif",
+   "source_sha256": "4a776cd8ddf82fd12fb6736b90cb5d8ab95732c43e16eb275effc81bdbb9cac0",
+   "lab_group": "PMC8313231"
+  },
+  {
+   "id": "PMC9925049-1659",
+   "kind": "stained-protein",
+   "doi": "10.7554/eLife.84155",
+   "title": "Recognition of galactose by a scaffold protein recruits a transcriptional activator for the GAL regulon induction in Candida albicans",
+   "license": "CC BY",
+   "pmc_link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9925049/",
+   "source_file": "https://pmc-oa-opendata.s3.amazonaws.com/PMC9925049.1/elife-84155-fig3-figsupp1-data2.zip",
+   "file_in_zip": "unlabelled.tif",
+   "source_sha256": "061861cdccd1dc9d7dd026d1ad1bd03d80d978e1e8c9d02445690babc6b692c8",
+   "lab_group": "PMC9925049"
+  },
+  {
+   "id": "PMC9977276-1714",
+   "kind": "stained-protein",
+   "doi": "10.7554/eLife.85003",
+   "title": "Nitrogenase resurrection and the evolution of a singular enzymatic mechanism",
+   "license": "CC BY",
+   "pmc_link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9977276/",
+   "source_file": "https://pmc-oa-opendata.s3.amazonaws.com/PMC9977276.1/elife-85003-fig4-figsupp1-data1.zip",
+   "file_in_zip": "FigureS4-SourceData.tif",
+   "source_sha256": "13eef88aa810f57a4b73294eb15b28ea1d8bf056a641dce68c30b10d3099da07",
+   "lab_group": "PMC9977276"
+  },
+  {
+   "id": "PMC10567115-1188",
+   "kind": "dna-agarose",
+   "doi": "10.7554/eLife.85921",
+   "title": "RNA-binding deficient TDP-43 drives cognitive decline in a mouse model of TDP-43 proteinopathy",
+   "license": "CC BY",
+   "pmc_link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10567115/",
+   "source_file": "https://pmc-oa-opendata.s3.amazonaws.com/PMC10567115.1/elife-85921-fig2-figsupp1-data1.zip",
+   "file_in_zip": "Fig2_SuppFig1_SourceData1_A.tif",
+   "source_sha256": "40928f9cd596e4929aa48e02dea98b93a8ef9bd93c3f5f90333bf2035542cf7a",
+   "lab_group": "PMC10567115"
+  },
+  {
+   "id": "PMC11875535-1385",
+   "kind": "dna-agarose",
+   "doi": "10.7554/eLife.97234",
+   "title": "The Kv2.2 channel mediates the inhibition of prostaglandin E2 on glucose-stimulated insulin secretion in pancreatic β-cells",
+   "license": "CC BY",
+   "pmc_link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11875535/",
+   "source_file": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11875535.1/elife-97234-fig2-data2.zip",
+   "file_in_zip": "DNA gel image.tif",
+   "source_sha256": "b61ee31765d51095b2a5683fd96d5f6b347a8d97fa0c6a4db661ce31fdeb98d5",
+   "lab_group": "PMC11875535"
+  },
+  {
+   "id": "PMC11875535-1387",
+   "kind": "dna-agarose",
+   "doi": "10.7554/eLife.97234",
+   "title": "The Kv2.2 channel mediates the inhibition of prostaglandin E2 on glucose-stimulated insulin secretion in pancreatic β-cells",
+   "license": "CC BY",
+   "pmc_link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11875535/",
+   "source_file": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11875535.1/elife-97234-fig7-figsupp1-data2.zip",
+   "file_in_zip": "DNA gel image.tif",
+   "source_sha256": "5c540fc56e7f1b51f8dc9e1689f28aeb8ecca26418e62b92483ce9d0b0b1806c",
+   "lab_group": "PMC11875535"
+  },
+  {
+   "id": "PMC9946442-1661",
+   "kind": "dna-agarose",
+   "doi": "10.7554/eLife.84327",
+   "title": "An IS-mediated, RecA-dependent, bet-hedging strategy in Burkholderia thailandensis",
+   "license": "CC BY",
+   "pmc_link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9946442/",
+   "source_file": "https://pmc-oa-opendata.s3.amazonaws.com/PMC9946442.1/elife-84327-fig1-data1.zip",
+   "file_in_zip": "Figure 1- Source data 1 unedited.tif",
+   "source_sha256": "77964ddedfc9f1a16e3b360b57f01cbef519f14c5358bac66b6a9d8682244457",
+   "lab_group": "PMC9946442"
+  },
+  {
+   "id": "PMC9946442-1667",
+   "kind": "dna-agarose",
+   "doi": "10.7554/eLife.84327",
+   "title": "An IS-mediated, RecA-dependent, bet-hedging strategy in Burkholderia thailandensis",
+   "license": "CC BY",
+   "pmc_link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9946442/",
+   "source_file": "https://pmc-oa-opendata.s3.amazonaws.com/PMC9946442.1/elife-84327-fig1-data4.zip",
+   "file_in_zip": "Figure 1 - Source figure 4 unedited.tif",
+   "source_sha256": "a617d183b0abb5c5940e40cfdd56ca5e7b9bb7264fdecdae6d5bb4c0d55cb58e",
+   "lab_group": "PMC9946442"
+  }
+ ]
+}
