@@ -24,7 +24,7 @@ So far we have tested the BandIt model on finding lanes from 75 published gels t
 
 Of the lanes the model reported, 95.0% were right (precision). Of the lanes on the gels, it found 96.3% (recall). F1 combines the two.
 
-Claude, an AI, located the correct lanes by eye, and no person has checked their positions yet. [Methods and all results](benchmark/RESULTS.md) explains how we scored the model and shows which gels it finds hardest.
+Claude, an AI, located the correct lanes by eye, and no person has checked their positions yet. [Methods and results](benchmark/RESULTS.md) explains how we scored the model and shows which gels it finds hardest.
 
 ## Use the model in your own analysis
 
