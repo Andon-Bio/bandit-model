@@ -8,7 +8,7 @@ The BandIt model finds the lanes in a picture of a gel. Give it a DNA, RNA or pr
 
 The model will also find the lanes in BandIt, a gel labeling tool in the making: drop in a gel, type your lane names, and get a labeled figure.
 
-You can help it learn by playing Gel CAPTCHA, a game where you mark the lanes and bands on published gels. Bandit, the ringtail above, is its mascot.
+You can help it learn by playing [Gel CAPTCHA](https://gel-captcha.pages.dev), a game where you mark the lanes and bands on published gels. Bandit, the ringtail above, is its mascot.
 
 This model was partly inspired by [GelGenie](https://github.com/mattaq31/GelGenie), which showed that AI can find bands on gel images. We believe the community can take gel tools even further together.
 
