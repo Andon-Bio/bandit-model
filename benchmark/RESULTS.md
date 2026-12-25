@@ -22,6 +22,8 @@ The BandIt model finds the lanes in a picture of a gel. We scored version 0.1 on
 |---|---|---|---|---|
 | 98.4% | 98.2% | 98.3% | 8 | 7 |
 
+On these gels, a lane counted as found if its true middle lay between the left and right edges that the model reported for it.
+
 ## Which gels it finds hardest
 
 Look at the lanes before you rely on them, above all in these cases:
@@ -39,7 +41,7 @@ Look at the lanes before you rely on them, above all in these cases:
 
 - **Input.** The model got each picture and whether the bands were bright or dark. A picture with two rows of wells counted as two gels.
 - **Correct lanes.** Claude, an AI, located every lane by eye, using the labels that the authors gave their lanes. As a check, a person counted the lanes on 20 gels. The counts matched on 14 gels, on 5 more once very unclear lanes were included, and differed on 1. No person has checked the positions yet.
-- **Found lanes.** The model gives one position for each lane it finds. We counted a lane as found if that position was close enough to the lane's true middle: within 40% of the usual distance between neighboring lanes. If lanes are 50 pixels apart, that's 20 pixels.
+- **Found lanes.** The model gives one position for each lane it finds. On the 75 gels, we counted a lane as found if that position was close enough to the lane's true middle: within 40% of the usual distance between neighboring lanes. If lanes are 50 pixels apart, that's 20 pixels.
 - **False lanes.** Every position that didn't match a lane counted as a false lane. That includes a second position on the same lane, and a position on a lane with nothing in it.
 - **Very unclear lanes** didn't count for or against the model.
 - **Confidence interval.** Gels from one lab are alike, so we worked it out by picking whole labs at random 10,000 times.
