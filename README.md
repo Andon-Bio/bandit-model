@@ -16,7 +16,7 @@ This model was partly inspired by [GelGenie](https://github.com/mattaq31/GelGeni
 
 ## How well it works
 
-We tested the BandIt model once, on 75 published gels that it had never seen, with 792 lanes from 32 labs.
+So far we have tested the BandIt model on finding lanes from 75 published gels that it had never seen. The gels hold 792 lanes and come from 32 labs.
 
 | | Precision | Recall | F1 |
 |---|---|---|---|
