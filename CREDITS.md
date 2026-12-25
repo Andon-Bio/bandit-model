@@ -4,7 +4,7 @@ The model learned from gels that these people published under licenses that allo
 
 ## GelGenie's pictures
 
-Matthew Aquilina, Nathan J. W. Wu, Kiros Kwan and others (2025). GelGenie: an AI-powered framework for gel electrophoresis image analysis. https://doi.org/10.1038/s41467-025-59189-0. Pictures: https://zenodo.org/records/14641949. [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). 67 pictures.
+Matthew Aquilina, Nathan J. W. Wu, Kiros Kwan and others (2025). GelGenie: an AI-powered framework for gel electrophoresis image analysis. https://doi.org/10.1038/s41467-025-59189-0. Pictures: https://zenodo.org/records/14641949. [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). 67 pictures. The model uses GelGenie's pictures, and none of its code or networks.
 
 Other labs gave GelGenie 27 of these 67. Its paper thanks these people for such gifts: Siyuan Stella Wang, Yichen Zhao, Huangchen Cui, Thomas Mayer, Joana Reis and Ricarda Törner.
 

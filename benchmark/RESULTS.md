@@ -44,6 +44,19 @@ Trust this test the most: nobody built or chose a model with these gels. To keep
 |---|---|---|---|---|---|
 | **BandIt model 0.1** | 8 | 7 | 98.4 | 98.2 | 98.3 |
 
+## Which gels it finds hardest
+
+- **Faint lanes.** On the 72 gels above, 12 of the 17 missed lanes are DNA lanes from one paper, and the other 5 are from one paper on proteins. It found 5 of the 16 lanes that Claude marked as unsure.
+- **Stained protein gels.** They hold 10 of the 18 false lanes on those 72.
+- **Lanes that touch.** On drawn gels with lanes 3 pixels apart and the same bands in each, it sometimes found none (65 of 209 lanes missed).
+- **Bare gel beside the outer lanes** is sometimes called a lane.
+- **Pictures with no gel lanes.** It marked 3 lanes on 50 empty drawn pictures. Our own limit was 2.
+- **Trimming.** Cutting 1% off every side changed the number of lanes on 15 of 165 gels.
+- **Several rows of wells, or two gels side by side,** need to be cut apart first.
+- **Bright or dark** is guessed when you don't say. The guess was wrong on 1 of 80 rows of training gels.
+
+Look at the lanes before you rely on them.
+
 ## What we took out
 
 We had also scored three other methods. We removed their scores because the comparisons weren't fair.
