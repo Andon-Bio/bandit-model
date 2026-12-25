@@ -1,5 +1,5 @@
 {
- "about": "Real gels that lane_network.npz learned from. It also learned from about 11,000 gels drawn by a program. Claude, an AI model, marked the lanes; no person has checked them.",
+ "about": "Real gels that lane_network.npz learned from. It also learned from about 11,000 gels drawn by a program. Claude, an AI model, located the lanes by eye; no person has checked them.",
  "gelgenie": {
   "credit": "Aquilina and others, GelGenie, https://doi.org/10.1038/s41467-025-59189-0",
   "source": "https://zenodo.org/records/14641949",

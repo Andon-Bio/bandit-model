@@ -4,7 +4,7 @@
 
 **Version 0.1, December 24, 2026**
 
-Labeling a gel figure by hand is slow: you find every lane, line up the names and annotate the ladder, then start over with the next gel. The BandIt model finds the lanes for you. Give it a picture of a nucleic acid or protein gel, with bright or dark bands, and it marks the middle of each lane and says how sure it is. It's free for noncommercial use.
+Labeling a gel figure by hand is slow: you find every lane, line up the names and annotate the ladder, then start over with the next gel. The BandIt model finds the lanes for you. Give it a picture of a nucleic acid or protein gel, with bright or dark bands, and it finds the middle of each lane and says how sure it is. It's free for noncommercial use.
 
 We're building the model into a gel labeling tool where you drop in a gel, type your lane names and get a labeled figure. We want to combine human expertise with AI to automate more of the tedium of lab work, so that scientists can focus on the creative parts.
 
@@ -12,7 +12,7 @@ This model was partly inspired by [GelGenie](https://github.com/mattaq31/GelGeni
 
 ## Start with the game
 
-[Play Gel CAPTCHA](https://gel-captcha.pages.dev) in your browser. You mark the lanes and bands on published gels, and your marks help train later versions of the BandIt model. Bandit, the ringtail above, is the game's mascot.
+[Play Gel CAPTCHA](https://gel-captcha.pages.dev) in your browser. You draw boxes around the lanes and bands on published gels, and your boxes help train later versions of the BandIt model. Bandit, the ringtail above, is the game's mascot.
 
 ## How well it works
 
@@ -22,9 +22,9 @@ So far we have tested the BandIt model on finding lanes from 75 published gels t
 |---|---|---|---|
 | Finding lanes | 95.0% | 96.3% | 95.7% |
 
-Of the lanes the model marked, 95.0% were right (precision). Of the lanes on the gels, it found 96.3% (recall). F1 combines the two.
+Of the lanes the model reported, 95.0% were right (precision). Of the lanes on the gels, it found 96.3% (recall). F1 combines the two.
 
-Claude, an AI, marked the correct lanes, and no person has checked their positions yet. [Methods and all results](benchmark/RESULTS.md) explains how we scored the model and shows which gels it finds hardest.
+Claude, an AI, located the correct lanes by eye, and no person has checked their positions yet. [Methods and all results](benchmark/RESULTS.md) explains how we scored the model and shows which gels it finds hardest.
 
 ## Use the model in your own analysis
 
@@ -39,11 +39,11 @@ The last line prints the lanes in `gel.tif` as JSON and draws them in `lanes.png
 
 ## What it learned from
 
-The BandIt model learned from 1,473 lanes on 148 published gel pictures, all marked by Claude, an AI, and from about 11,000 gels drawn by a program. Of the pictures, 67 are from GelGenie's collection and 81 are from 44 other papers. [trained_on.json](trained_on.json) lists them all, and [CREDITS.md](CREDITS.md) credits the authors.
+The BandIt model learned from 1,473 lanes on 148 published gel pictures, all located by Claude, an AI, and from about 11,000 gels drawn by a program. Of the pictures, 67 are from GelGenie's collection and 81 are from 44 other papers. [trained_on.json](trained_on.json) lists them all, and [CREDITS.md](CREDITS.md) credits the authors.
 
 ## License
 
-You can use, change and share the BandIt model for noncommercial purposes under the [PolyForm Noncommercial license](LICENSE.md). Every version we release stays free for noncommercial use. [LICENSES.md](LICENSES.md) covers the code, the model, the lane marks and the pictures.
+You can use, change and share the BandIt model for noncommercial purposes under the [PolyForm Noncommercial license](LICENSE.md). Every version we release stays free for noncommercial use. [LICENSES.md](LICENSES.md) covers the code, the model, the lane positions and the pictures.
 
 If you work at a company and want to run your own copy or build on this work, write to bandit@andon.bio.
 

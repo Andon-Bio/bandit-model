@@ -1,6 +1,6 @@
 # Credits
 
-The model learned from gels that these people published under licenses that allow it. They had no part in making the model and haven't endorsed it. We cropped some pictures, made them smaller, and marked the lanes.
+The model learned from gels that these people published under licenses that allow it. They had no part in making the model and haven't endorsed it. We cropped some pictures, made them smaller, and recorded where the lanes are.
 
 ## GelGenie's pictures
 
