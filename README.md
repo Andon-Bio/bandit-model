@@ -6,7 +6,7 @@
 
 Labeling a gel figure by hand is slow: you find every lane, line up the names and annotate the ladder, then start over with the next gel. The BandIt model finds the lanes for you. Give it a picture of a nucleic acid or protein gel, with bright or dark bands, and it finds the middle of each lane and says how sure it is. It's free for noncommercial use.
 
-We're building the model into a gel labeling tool where you drop in a gel, type your lane names and get a labeled figure. We want to combine human expertise with AI to automate more of the tedium of lab work, so that scientists can focus on the creative parts.
+Gel software often tries to do everything, so labeling one figure means finding your way around the rest. We're building a tool for one workflow: drop in your gel, type your lane names, quantify bands (if desired), and get a labeled figure. The BandIt model will find the lanes for it. We want to combine human expertise with AI to automate more of the tedium of lab work, so that scientists can focus on the creative parts.
 
 This model was partly inspired by [GelGenie](https://github.com/mattaq31/GelGenie), which showed that AI can find bands on gel images. We believe the community can take gel tools even further together.
 
