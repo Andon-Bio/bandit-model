@@ -35,7 +35,7 @@ Tested once, on 75 published gels that we kept aside: 792 lanes from 32 labs. Th
 | Finding bands | Not tested yet | | |
 | Measuring bands | Not tested yet | | |
 
-Claude, an AI, marked the correct lanes. [Methods and all results](benchmark/RESULTS.md) has the definitions, and the scores on a second set of 72 gels. We plan to put that set on Zenodo, so that you can test the model yourself.
+Claude, an AI, marked the correct lanes, and no person has checked their positions yet. [Methods and all results](benchmark/RESULTS.md) has the definitions, and the scores on a second set of 72 gels. We plan to put that set on Zenodo, so that you can test the model yourself.
 
 ## Versions
 
@@ -58,9 +58,10 @@ Look at the lanes before you rely on them.
 
 ## What it learned from
 
-- About 11,000 gels drawn by a program, with lanes at known places.
-- 84 rows of lanes from 67 of GelGenie's published pictures.
-- 81 published gels from 44 papers.
+1,473 lanes on 148 published gel pictures, all marked by Claude and checked by no person, and about 11,000 gels drawn by a program.
+
+- 67 of the pictures are from GelGenie's published collection.
+- 81 are from 44 other papers.
 
 It started from no one else's network. `trained_on.json` lists every real gel, and `CREDITS.md` credits the authors. No gel from Andon Bio's lab was used, and no player's labels, because the game hadn't started. The program that draws the practice gels isn't included, so you can repeat the benchmark but not the training.
 
