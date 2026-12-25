@@ -12,7 +12,7 @@ This model was partly inspired by [GelGenie](https://github.com/mattaq31/GelGeni
 
 ## Start with the game
 
-[Play Gel CAPTCHA](https://gel-captcha.pages.dev) in your browser. You draw boxes around the lanes and bands on published gels, and your boxes help train later versions of the BandIt model. Bandit, the ringtail above, is the game's mascot.
+[Play Gel CAPTCHA](https://gel-captcha.pages.dev) in your browser. You draw a box around each lane and click the bands on published gels, and your answers help train later versions of the BandIt model. Bandit, the ringtail above, is the game's mascot.
 
 ## How well it works
 
