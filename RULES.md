@@ -6,7 +6,7 @@ Written 2026-12-24, before this model on its own was scored on any gel it hadn't
 2. **What it is compared with:** peaks in the brightness across the gel (`profile`), autogel at its default settings (`autogel`), and GelGenie's fine-tuned network with our step from bands to lanes (`gelgenie`). The settings of `profile` and `gelgenie` were picked on 80 rows of training gels by trying 672 and 168 combinations and keeping the one with the fewest mistakes. Nothing else will be tried after a score is seen.
 3. **Which gels:**
    - *Open benchmark:* gels set aside for comparing versions. Anybody can repeat this one. An earlier version was picked on these gels, and a finished program around this network passed a limit on them. So this score may flatter this model a little, and the readme must say so.
-   - *Closed gels:* scored once, by a separate Claude session that hands back totals only. This is the number to lead with, because nobody has built or picked anything with these gels.
+   - *Closed gels:* scored once, by a separate Claude that reports only the totals. This is the number to lead with, because nobody has built or picked anything with these gels.
 4. **What is published:** both scores for every method, with 95% ranges, whatever they show. If GelGenie or autogel does better, the readme says that first.
 5. **A caution on GelGenie's own pictures:** its networks learned from many of them, so on those gels the comparison favors GelGenie. On gels from other papers it doesn't.
 6. Our network learned from 84 rows of GelGenie's pictures too. The closed GelGenie gels are different gels from the same few labs, so they are easier for it than gels from a new lab.
