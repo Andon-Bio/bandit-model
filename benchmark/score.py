@@ -1,4 +1,4 @@
-"""Score lane finders on marked gels.
+"""Score lane finders on gels whose lane positions are known.
 
     python score.py SET_FOLDER METHOD [METHOD ...] [--out results.json]
 
@@ -6,13 +6,13 @@ METHOD names a file in methods/ with a function `lanes(pixels, bright)` that ret
 pixels. Every method gets the same thing: one row of wells at full width, and whether bands are bright or dark.
 None gets the number of lanes.
 
-The rules, written before any method was scored:
-1. A found lane matches a marked lane when their middles are at most 0.4 of the usual space between that row's marked
-   lanes apart (0.5 of the lane's width when only one lane is marked). Closest pairs first, one to one.
-2. A marked lane with no match is missed.
-3. A lane marked unsure never counts as missed, and finding it once isn't false.
-4. Every other found lane is false, also on a place that the authors labeled and that holds nothing. How many of the
-   false lanes lie on such places is reported too.
+The rules:
+1. A found lane matches a real lane when their middles are close: within 0.4 of the usual distance between neighboring
+   lanes in that row (within 0.5 of the lane's width when the row has one lane). Closest pairs first, one to one.
+2. A real lane with no match is missed.
+3. A lane listed in `unsure_lanes_x` never counts as missed, and finding it once isn't false.
+4. Every other found lane is false, also on an empty lane. How many false lanes lie on the empty lanes listed in
+   `empty_labeled_x` is reported too.
 5. A row is right when it has nothing missed and nothing false.
 A method that fails on a picture has found no lanes there; the number of failures is reported.
 The ranges come from drawing whole labs again with replacement, 10,000 times, because gels from one lab are alike.

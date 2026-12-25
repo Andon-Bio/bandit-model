@@ -15,7 +15,7 @@ import numpy as np
 from PIL import Image
 
 HEIGHT, WIDTH = 120, 512  # what the network looks at
-CUT = 0.4  # a lane is reported from this score on; set before any real gel was scored
+CUT = 0.4  # a lane is reported from this score on
 LOOKS = 0, 0.015, -0.015  # looks at the picture whole, trimmed and with a margin, so a small trim rarely matters
 CLOSE = 0.4  # of the usual space between lanes; nearer than this to a surer lane, it is the same lane
 APART = 7  # columns of the small picture; closer peaks count as one lane
@@ -130,7 +130,7 @@ def find(signal: np.ndarray, bright: bool = True, net: dict | None = None, cut: 
     for i in sorted(peaks, key=lambda i: (-h[i], i)):
         if all(abs(i - j) >= APART for j in kept):
             kept.append(i)
-    if len(kept) > 2:  # two marks on one lane lie much closer than lanes do
+    if len(kept) > 2:  # two positions on one lane lie much closer than lanes do
         usual, best = CLOSE * float(np.median(np.diff(sorted(kept)))), kept
         kept = [i for n, i in enumerate(best) if all(abs(i - j) >= usual for j in best[:n])]
     kept.sort()

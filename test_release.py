@@ -67,6 +67,6 @@ def test_scoring_rules():
     assert result([100, 200, 300]) == {}  # an unsure lane isn't missed
     assert result([139, 200, 300, 400]) == {"unsure_found": 1}
     assert result([141, 200, 300]) == {"missed": 1, "false": 1}  # more than 0.4 of the space away
-    assert result([95, 105, 200, 300]) == {"false": 1}  # one found lane for each marked lane
+    assert result([95, 105, 200, 300]) == {"false": 1}  # one found lane for each real lane
     assert result([100, 200, 300, 395, 405]) == {"false": 1, "unsure_found": 1}
     assert result([100, 200, 300, 500]) == {"false": 1, "false_on_empty": 1}
