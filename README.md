@@ -8,16 +8,11 @@ Labeling a gel figure by hand is slow: you find every lane, line up the names an
 
 We're building the model into a gel labeling tool where you drop in a gel, type your lane names and get a labeled figure. We want to combine human expertise with AI to automate more of the tedium of lab work, so that scientists can focus on the creative parts.
 
-You can help train later versions of the model by playing [Gel CAPTCHA](https://gel-captcha.pages.dev), a game where you mark the lanes and bands on published gels. Bandit, the ringtail above, is the game's mascot.
-
 This model was partly inspired by [GelGenie](https://github.com/mattaq31/GelGenie), which showed that AI can find bands on gel images. We believe the community can take gel tools even further together.
 
-## Run it
+## Start with the game
 
-    pip install -r requirements.txt
-    python -m lanefinder gel.tif --marked lanes.png
-
-This draws the lanes it finds in `lanes.png`, so you can check them. It takes about a third of a second, and your gel stays on your computer.
+[Play Gel CAPTCHA](https://gel-captcha.pages.dev) in your browser. You mark the lanes and bands on published gels, and your marks help train later versions of the BandIt model. Bandit, the ringtail above, is the game's mascot.
 
 ## How well it works
 
@@ -30,6 +25,17 @@ We tested the BandIt model once, on 75 published gels that it had never seen, wi
 Of the lanes the model marked, 95.0% were right (precision). Of the lanes on the gels, it found 96.3% (recall). F1 combines the two.
 
 Claude, an AI, marked the correct lanes, and no person has checked their positions yet. [Methods and all results](benchmark/RESULTS.md) explains how we scored the model and shows which gels it finds hardest.
+
+## Use the model in your own analysis
+
+If you analyze gels with your own scripts, the BandIt model can replace the step where you draw lanes by hand. It gives you the position of each lane in pixels, so your script can cut out the lanes, plot their profiles or measure their bands, for one gel or a folder of them.
+
+    git clone https://github.com/Andon-Bio/bandit-model
+    cd bandit-model
+    pip install -r requirements.txt
+    python -m lanefinder gel.tif --marked lanes.png
+
+The last line prints the lanes in `gel.tif` as JSON and draws them in `lanes.png`, so you can check them. Each picture takes about a third of a second and stays on your computer.
 
 ## What it learned from
 
