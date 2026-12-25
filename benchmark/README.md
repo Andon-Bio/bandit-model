@@ -8,7 +8,7 @@ To score the model on gels of your own, make a folder with your pictures and a f
       "lanes_x": [100, 180, 260], "unsure_lanes_x": [], "empty_labeled_x": [],
       "lane_width": 60, "kind": "protein", "lab": "ours"}]
 
-`box` is the part of the picture to use, as left, top, right and bottom. `lanes_x` holds the middle of each lane. All positions are in pixels. `kind` and `lab` are names you choose, to group the gels.
+`box` is the part of the picture to use, as left, top, right and bottom. `lanes_x` holds the middle of each lane, `unsure_lanes_x` the middle of each lane that's too unclear to count, and `empty_labeled_x` the middle of each empty lane. All positions are in pixels. `kind` and `lab` are names you choose, to group the gels.
 
 Then run, from this folder:
 
