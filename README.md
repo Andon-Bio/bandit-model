@@ -27,16 +27,15 @@ It needs only numpy and Pillow, took about a third of a second for each picture 
 
 ## How well it works
 
-Tested on two sets of published gels. The model learned from neither.
+Tested once, on 75 published gels that we kept aside: 792 lanes from 32 labs. The model never learned from them.
 
-| Finding lanes | Precision | Recall | F1 |
+| | Precision | Recall | F1 |
 |---|---|---|---|
-| Gels kept aside for one final test (75 gels, 792 lanes) | 95.0% | 96.3% | 95.7% |
-| Gels you can download to test it yourself (72 gels, 706 lanes) | 97.5% | 97.6% | 97.5% |
+| Finding lanes | 95.0% | 96.3% | 95.7% |
+| Finding bands | Not tested yet | | |
+| Measuring bands | Not tested yet | | |
 
-Finding bands and measuring bands: not tested yet.
-
-Claude, an AI, marked the correct lanes. [Methods and all results](benchmark/RESULTS.md) has the definitions, and says which score to trust more.
+Claude, an AI, marked the correct lanes. [Methods and all results](benchmark/RESULTS.md) has the definitions, and other gels that you can download to test it yourself.
 
 ## Versions
 

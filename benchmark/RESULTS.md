@@ -25,7 +25,7 @@ Trust this test the most: nobody built or chose a model with these gels. To keep
 
 ## Gels you can download to test it yourself
 
-72 gels, 706 lanes, 18 labs.
+72 gels, 706 lanes, 18 labs. The model wasn't trained on any of them, or on any gel from the same papers or labs. But we used them to choose an earlier version of it, so its score here may run a little high. For how well it works on new gels, trust the final test above.
 
 | Method | Missed | False | Precision | Recall | F1 |
 |---|---|---|---|---|---|
@@ -34,7 +34,6 @@ Trust this test the most: nobody built or chose a model with these gels. To keep
 | Rules written by hand | 58 | 187 | 77.6 (68.3 to 86.1) | 91.8 (81.6 to 98.4) | 84.1 (75.8 to 90.4) |
 
 - The gap between our two networks may be chance.
-- We chose the earlier network with these gels, so both may score a little high on them.
 - The earlier network and the rules written by hand were never released, so you can't repeat those rows.
 
 ## More gels from the labs in GelGenie's collection
