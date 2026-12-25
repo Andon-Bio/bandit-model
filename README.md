@@ -16,15 +16,15 @@ This model was partly inspired by [GelGenie](https://github.com/mattaq31/GelGeni
 
 ## How well it works
 
-So far we have tested the BandIt model on finding lanes from 75 published gels that it had never seen. These gels contained 792 lanes and came from 32 labs.
+So far we have tested the BandIt model on finding lanes from 74 published gels that it had never seen. These gels contained 784 lanes and came from 32 labs.
 
 | | Precision | Recall | F1 |
 |---|---|---|---|
-| Finding lanes | 95.0% | 96.3% | 95.7% |
+| Finding lanes | 95.4% | 96.2% | 95.8% |
 
-Of the lanes the model reported, 95.0% were right (precision). Of the lanes on the gels, it found 96.3% (recall). F1 combines the two.
+Of the lanes the model reported, 95.4% were right (precision). Of the lanes on the gels, it found 96.2% (recall). F1 combines the two.
 
-Claude, an AI, located the correct lanes by eye, and no person has checked their positions yet. [Methods and results](benchmark/RESULTS.md) explains how we scored the model and shows which gels it finds hardest.
+Claude, an AI, located the lanes by eye. A molecular biologist with >15 years of hands-on experience then checked and corrected them. [Methods and results](benchmark/RESULTS.md) explains how we scored the model and shows which gels it finds hardest.
 
 ## Use the model in your own analysis
 
