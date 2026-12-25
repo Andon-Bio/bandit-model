@@ -1,17 +1,19 @@
-# Repeat the benchmark
+# Score a lane finder on your own gels
 
-1. Get the test gels, `gel-lane-benchmark.zip`, and unzip them. We plan to put them on Zenodo, and the link will be here. Each picture's license and paper are in `set.json`.
-2. Run, from this folder:
+`score.py` is the program that scored the BandIt model. The scoring rules are at the top of the file, and [RESULTS.md](RESULTS.md) has the scores.
 
-       pip install -r requirements.txt
-       python score.py /path/to/gel-lane-benchmark bandit_model --out results.json
+To score the model on gels of your own, make a folder with your pictures and a file called `set.json`, with one entry for each row of wells:
 
-It takes a few minutes. The top of `score.py` states the scoring rules. Then work out precision, recall and F1:
+    [{"id": "gel1", "picture": "gel1.png", "box": [0, 0, 600, 400], "bands": "dark",
+      "lanes_x": [100, 180, 260], "unsure_lanes_x": [], "empty_labeled_x": [],
+      "lane_width": 60, "kind": "protein", "lab": "ours"}]
 
-       python precision_recall.py /path/to/gel-lane-benchmark/set.json results.json
+`box` is the part of the picture to use, as left, top, right and bottom. `lanes_x` holds the middle of each lane. All positions are in pixels. `kind` and `lab` are names you choose, to group the gels.
 
-[RESULTS.md](RESULTS.md) has every score so far.
+Then run, from this folder:
 
-**Add your own method:** put a file in `methods/` with a line `ABOUT = "..."` and a function `lanes(pixels, bright)` that returns the middle of each lane in pixels. Please don't train or tune on these gels, or the score means nothing.
+    pip install -r requirements.txt
+    python score.py /path/to/folder bandit_model --out results.json
+    python precision_recall.py /path/to/folder/set.json results.json
 
-`make_set.py` and `credits.py` show how the set and its credits were made. `lanes_of.py` runs one method on one picture.
+**Score another method:** put a file in `methods/` with a line `ABOUT = "..."` and a function `lanes(pixels, bright)` that returns the middle of each lane in pixels. Then give its name to `score.py`.

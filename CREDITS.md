@@ -55,9 +55,9 @@ Other labs gave GelGenie 27 of these 67. Its paper thanks these people for such 
 - Russell P Swift, Rubayet Elahi, Krithika Rajaram and others (2023). The Plasmodium falciparum apicoplast cysteine desulfurase provides sulfur for both iron-sulfur cluster assembly and tRNA modification. https://doi.org/10.7554/eLife.84491. [CC BY](https://creativecommons.org/licenses/by/4.0/). 3 gels.
 - Laura Sophie Kremer, Guanbin Gao, Giovanni Rigoni and others (2025). Tissue-specific responses to TFAM and mtDNA copy number manipulation in prematurely ageing mice. https://doi.org/10.7554/eLife.104461. [CC BY](https://creativecommons.org/licenses/by/4.0/). 2 gels.
 
-## Gels in the open benchmark
+## Gels in another test
 
-The model learned from none of these.
+We tested the model on these gels too. It learned from none of them.
 
 - Ivana Petrovic, Samit Desai, Polina Isaikina and others (2026). A high-resolution analysis of arrestin2 interactions responsible for CCR5 endocytosis. https://doi.org/10.7554/eLife.106839. [CC BY](https://creativecommons.org/licenses/by/4.0/). 7 gels.
 - Trung Thach, KanagaVijayan Dhanabalan, Shiwangi Maurya and others (2026). Bifunctional architecture enables substrate catalysis and channeling in Paracoccus TMAO demethylase. https://doi.org/10.7554/eLife.109964. [CC BY](https://creativecommons.org/licenses/by/4.0/). 1 gel.

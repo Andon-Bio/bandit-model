@@ -1,6 +1,6 @@
 # Methods and all results
 
-Version 0.1, scored on December 24, 2026, for finding lanes. [RULES.md](../RULES.md) says what was fixed before scoring, and the [benchmark readme](README.md) says how to repeat it.
+Version 0.1, scored on December 24, 2026, for finding lanes. [RULES.md](../RULES.md) says what was fixed before scoring, and the [benchmark readme](README.md) says how to score the model on your own gels.
 
 ## Methods
 
@@ -23,19 +23,6 @@ Version 0.1, scored on December 24, 2026, for finding lanes. [RULES.md](../RULES
 
 Trust this test the most: nobody built or chose a model with these gels. To keep them secret we saved only totals and the interval for recall, so the other intervals can't be worked out.
 
-## A second set, to test it yourself
-
-72 gels, 706 lanes, 18 labs. We plan to put them on Zenodo, and the link will be here. The model wasn't trained on any of them, or on any gel from the same papers or labs. But we used them to choose an earlier version of it, so its score here may run a little high. For how well it works on new gels, trust the final test above.
-
-| Method | Missed | False | Precision | Recall | F1 |
-|---|---|---|---|---|---|
-| **BandIt model 0.1** | 17 | 18 | 97.5 (94.9 to 99.0) | 97.6 (93.3 to 100.0) | 97.5 (94.7 to 99.2) |
-| An earlier network, never released | 40 | 16 | 97.7 (95.8 to 99.0) | 94.3 (85.4 to 99.0) | 96.0 (91.0 to 98.8) |
-| Rules written by hand | 58 | 187 | 77.6 (68.3 to 86.1) | 91.8 (81.6 to 98.4) | 84.1 (75.8 to 90.4) |
-
-- The gap between our two networks may be chance.
-- The earlier network and the rules written by hand were never released, so you can't repeat those rows.
-
 ## More gels from the labs in GelGenie's collection
 
 433 lanes from pictures that GelGenie's authors published, which no model of ours had seen. This test is easier for our model, which learned from other gels of the same labs. A lane counted as found when the middle of the real lane lay inside the found lane's box.
@@ -46,8 +33,8 @@ Trust this test the most: nobody built or chose a model with these gels. To keep
 
 ## Which gels it finds hardest
 
-- **Faint lanes.** On the 72 gels above, 12 of the 17 missed lanes are DNA lanes from one paper, and the other 5 are from one paper on proteins. It found 5 of the 16 lanes that Claude called unsure.
-- **Stained protein gels.** They hold 10 of the 18 false lanes on those 72.
+- **Faint lanes.** In another test, on 72 gels with 706 lanes, the model missed 17 lanes. 12 of them are DNA lanes from one paper, and the other 5 are from one paper on proteins. It also found only 5 of 16 lanes that Claude called unsure.
+- **Stained protein gels.** In the same test on 72 gels, 10 of the 18 false lanes were on stained protein gels.
 - **Lanes that touch.** On drawn gels with lanes 3 pixels apart and the same bands in each, it sometimes found none (65 of 209 lanes missed).
 - **Bare gel beside the outer lanes** is sometimes called a lane.
 - **Pictures with no gel lanes.** It found 3 lanes on 50 empty drawn pictures. Our own limit was 2.

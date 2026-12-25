@@ -43,7 +43,7 @@ The BandIt model learned from 1,473 lanes on 148 published gel pictures, all loc
 
 ## License
 
-You can use, change and share the BandIt model for noncommercial purposes under the [PolyForm Noncommercial license](LICENSE.md). Every version we release stays free for noncommercial use. [LICENSES.md](LICENSES.md) covers the code, the model, the lane positions and the pictures.
+You can use, change and share the BandIt model for noncommercial purposes under the [PolyForm Noncommercial license](LICENSE.md). Every version we release stays free for noncommercial use. [LICENSES.md](LICENSES.md) covers the code, the model and the pictures.
 
 If you work at a company and want to run your own copy or build on this work, write to bandit@andon.bio.
 

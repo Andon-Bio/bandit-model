@@ -19,5 +19,6 @@ Written 2026-12-24, before this model on its own was scored on any gel it hadn't
 - `benchmark/RESULTS.md` also gives precision, recall and F1, worked out from the same counts of missed and false lanes.
 - Both tests ran as written, with the files checked against their checksums.
 - We promised above to publish every method's score. We took out the scores of GelGenie, autogel and our own simple peak finder (`profile`), because those comparisons weren't fair. `benchmark/RESULTS.md` says why.
+- We haven't published the open benchmark's gels yet, so nobody else can repeat that test. Its scores aren't on the results page for now.
 - One closed picture has a color profile that Pillow refuses to open. The limit was raised for all methods before scoring. `lanefinder/picture.py` now does that itself.
 - That change doesn't touch how lanes are found. `lane_network.py` and `lane_network.npz` are the files that were scored.
