@@ -35,7 +35,7 @@ Tested once, on 75 published gels that we kept aside: 792 lanes from 32 labs. Th
 | Finding bands | Not tested yet | | |
 | Measuring bands | Not tested yet | | |
 
-Claude, an AI, marked the correct lanes. [Methods and all results](benchmark/RESULTS.md) has the definitions, and other gels that you can download to test it yourself.
+Claude, an AI, marked the correct lanes. [Methods and all results](benchmark/RESULTS.md) has the definitions, and the scores on a second set of 72 gels. We plan to put that set on Zenodo, so that you can test the model yourself.
 
 ## Versions
 
@@ -45,8 +45,8 @@ The date is the day we finished the model and scored it. Each public release rai
 
 ## Where it fails
 
-- **Faint lanes.** On the gels you can download, 12 of the 17 missed lanes are DNA lanes from one paper, and the other 5 are from one paper on proteins. It found 5 of the 16 lanes that Claude marked as unsure.
-- **Stained protein gels.** They hold 10 of the 18 false lanes on those gels.
+- **Faint lanes.** On the second set of gels, 12 of the 17 missed lanes are DNA lanes from one paper, and the other 5 are from one paper on proteins. It found 5 of the 16 lanes that Claude marked as unsure.
+- **Stained protein gels.** They hold 10 of the 18 false lanes on that set.
 - **Lanes that touch.** On drawn gels with lanes 3 pixels apart and the same bands in each, it sometimes found none (65 of 209 lanes missed).
 - **Bare gel beside the outer lanes** is sometimes called a lane.
 - **Pictures with no gel lanes.** It marked 3 lanes on 50 empty drawn pictures. Our own limit was 2, so it failed that test.

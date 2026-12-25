@@ -1,6 +1,6 @@
 # Repeat the benchmark
 
-1. Get the test gels (`gel-lane-benchmark.zip`, from Zenodo) and unzip them. Each picture's license and paper are in `set.json`.
+1. Get the test gels, `gel-lane-benchmark.zip`, and unzip them. We plan to put them on Zenodo, and the link will be here. Each picture's license and paper are in `set.json`.
 2. Run, from this folder:
 
        pip install -r requirements.txt

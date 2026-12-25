@@ -23,9 +23,9 @@ Version 0.1, scored on December 24, 2026, for finding lanes. [RULES.md](../RULES
 
 Trust this test the most: nobody built or chose a model with these gels. To keep them secret we saved only totals and the interval for recall, so the other intervals can't be worked out.
 
-## Gels you can download to test it yourself
+## A second set, to test it yourself
 
-72 gels, 706 lanes, 18 labs. The model wasn't trained on any of them, or on any gel from the same papers or labs. But we used them to choose an earlier version of it, so its score here may run a little high. For how well it works on new gels, trust the final test above.
+72 gels, 706 lanes, 18 labs. We plan to put them on Zenodo, and the link will be here. The model wasn't trained on any of them, or on any gel from the same papers or labs. But we used them to choose an earlier version of it, so its score here may run a little high. For how well it works on new gels, trust the final test above.
 
 | Method | Missed | False | Precision | Recall | F1 |
 |---|---|---|---|---|---|
