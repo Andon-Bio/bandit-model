@@ -49,7 +49,7 @@ If you work at a company and want to run your own copy or build on this work, wr
 
 ## Cite it
 
-Andon Bio (2026). The BandIt model. Give the version number and the address of this repository. Claude, an AI model, did most of this work, directed by people.
+> Andon Bio (2026). The BandIt model, version 0.1. https://github.com/Andon-Bio/bandit-model
 
 ## Try GelGenie too
 
