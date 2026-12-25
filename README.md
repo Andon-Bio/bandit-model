@@ -6,7 +6,7 @@
 
 The BandIt model finds the lanes in a picture of a gel. Give it a DNA, RNA or protein gel, with bright bands or dark, and it returns the middle of each lane and how sure it is. It's free for noncommercial use.
 
-Andon Bio is building the model into BandIt, a gel labeling tool: drop in a gel, type your lane names, and get a labeled figure.
+The model will also find the lanes in BandIt, a gel labeling tool in the making: drop in a gel, type your lane names, and get a labeled figure.
 
 You can help it learn by playing Gel CAPTCHA, a game where you mark the lanes and bands on published gels. Bandit, the ringtail above, is its mascot.
 
@@ -51,4 +51,4 @@ Please cite GelGenie too. Matthew Aquilina, Katherine Dunn and their colleagues 
 
 > Aquilina, M., Wu, N. J. W., Kwan, K., Bušić, F., Dodd, J., Nicolás-Sáenz, L., O'Callaghan, A., Bankhead, P. & Dunn, K. E. GelGenie: an AI-powered framework for gel electrophoresis image analysis. *Nature Communications* 16, 4087 (2025).
 
-Claude, an AI model, did most of this work, directed by people at Andon Bio.
+Claude, an AI model, did most of this work, directed by people.
