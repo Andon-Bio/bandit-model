@@ -1,6 +1,6 @@
 # Methods and all results
 
-All on 2026-12-24, for finding lanes. [RULES.md](../RULES.md) says what was fixed before scoring, and the [benchmark readme](README.md) says how to repeat it.
+Version 0.1, scored on December 24, 2026, for finding lanes. [RULES.md](../RULES.md) says what was fixed before scoring, and the [benchmark readme](README.md) says how to repeat it.
 
 ## Methods
 
@@ -9,7 +9,7 @@ All on 2026-12-24, for finding lanes. [RULES.md](../RULES.md) says what was fixe
 - **Intervals**, in brackets, are 95% confidence intervals. We picked whole labs at random 10,000 times and scored each pick, because gels from one lab are alike.
 - **The answer key.** Claude, an AI model, marked every lane by eye, using the authors' own lane labels. A second Claude marked 111 of the gels again without seeing the first marks, and no gel's lane count truly differed. One person counted the lanes on 20 gels: 14 counts were the same, 5 more were the same once the lanes Claude called unsure were included, and 1 differed. No person has checked the positions.
 
-## Gels kept secret until one final test
+## Gels kept aside for one final test
 
 75 gels, 792 lanes, 32 labs. These gels are used up now. No later version will be scored on them.
 
@@ -23,7 +23,7 @@ All on 2026-12-24, for finding lanes. [RULES.md](../RULES.md) says what was fixe
 
 Trust this test the most: nobody built or chose a model with these gels. To keep them secret we saved only totals and the interval for recall, so the other intervals can't be worked out.
 
-## Gels you can download and score yourself
+## Gels you can download to test it yourself
 
 72 gels, 706 lanes, 18 labs.
 

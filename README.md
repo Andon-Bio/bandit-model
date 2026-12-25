@@ -2,7 +2,7 @@
 
 # The BandIt model
 
-**Version 0.1**, the first public release. The model file is `lanefinder/lane_network.npz`, and its sha256 starts with `9329e582`.
+**Version 0.1, December 24, 2026.** This is the first public release. The model file is `lanefinder/lane_network.npz`, and its sha256 starts with `9329e582`.
 
 A small network that finds the lanes in a picture of a gel. Andon Bio releases it free for noncommercial use. We're building it into BandIt, a free tool that labels gel figures. That tool isn't open yet.
 
@@ -27,19 +27,22 @@ It needs only numpy and Pillow, took about a third of a second for each picture 
 
 ## How well it works
 
-Tested on 75 published gels it had never seen: 792 lanes from 32 labs.
+Tested on two sets of published gels. The model learned from neither.
 
-| | Precision | Recall | F1 |
+| Finding lanes | Precision | Recall | F1 |
 |---|---|---|---|
-| Finding lanes | 95.0% | 96.3% | 95.7% |
-| Finding bands | Not tested yet | | |
-| Measuring bands | Not tested yet | | |
+| Gels kept aside for one final test (75 gels, 792 lanes) | 95.0% | 96.3% | 95.7% |
+| Gels you can download to test it yourself (72 gels, 706 lanes) | 97.5% | 97.6% | 97.5% |
 
-Claude, an AI, marked the correct lanes. [Methods and all results](benchmark/RESULTS.md) has the definitions and a second set of gels that you can score yourself.
+Finding bands and measuring bands: not tested yet.
+
+Claude, an AI, marked the correct lanes. [Methods and all results](benchmark/RESULTS.md) has the definitions, and says which score to trust more.
 
 ## Versions
 
-Each public release raises the second number: 0.2, then 0.3. Version 1.0 will have passed tests on lanes, bands and amounts, with answers marked by gel scientists or known from what was loaded. [Methods and all results](benchmark/RESULTS.md) says what each version was tested on.
+- **0.1, December 24, 2026.** Finds lanes.
+
+The date is the day we finished the model and scored it. Each public release raises the second number: 0.2, then 0.3. Version 1.0 will have passed tests on lanes, bands and amounts, with answers marked by gel scientists or known from what was loaded. [Methods and all results](benchmark/RESULTS.md) says what each version was tested on.
 
 ## Where it fails
 
