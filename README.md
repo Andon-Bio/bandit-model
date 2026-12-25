@@ -4,7 +4,7 @@
 
 **Version 0.1, December 24, 2026**
 
-Labeling a gel figure by hand is slow: you find every lane, line up the names and match the ladder, then start over with the next gel. The BandIt model finds the lanes for you. Give it a picture of a nucleic acid or protein gel, with bright or dark bands, and it marks the middle of each lane and says how sure it is. It's free for noncommercial use.
+Labeling a gel figure by hand is slow: you find every lane, line up the names and annotate the ladder, then start over with the next gel. The BandIt model finds the lanes for you. Give it a picture of a nucleic acid or protein gel, with bright or dark bands, and it marks the middle of each lane and says how sure it is. It's free for noncommercial use.
 
 We're building the model into a gel labeling tool, also called BandIt, where you drop in a gel, type your lane names and get a labeled figure. We want to combine scientists' expertise with AI to automate more of the tedium of lab work, so that scientists can focus on the creative parts.
 
