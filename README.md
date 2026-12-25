@@ -51,6 +51,8 @@ If you work at a company and want to run your own copy or build on this work, wr
 
 Andon Bio (2026). The BandIt model. Give the version number and the address of this repository. Claude, an AI model, did most of this work, directed by people.
 
-Please cite GelGenie too. Matthew Aquilina, Katherine Dunn and their colleagues at the University of Edinburgh made it. They also openly shared gel pictures, some from other labs, that the BandIt model learned from. [Their paper](https://doi.org/10.1038/s41467-025-59189-0):
+## Try GelGenie too
+
+[GelGenie](https://github.com/mattaq31/GelGenie) finds the bands on gel images. Matthew Aquilina, Katherine Dunn and their colleagues at the University of Edinburgh made it. They also openly shared gel pictures, some from other labs, that the BandIt model learned from. [Their paper](https://doi.org/10.1038/s41467-025-59189-0) describes how it works:
 
 > Aquilina, M., Wu, N. J. W., Kwan, K., Bušić, F., Dodd, J., Nicolás-Sáenz, L., O'Callaghan, A., Bankhead, P. & Dunn, K. E. GelGenie: an AI-powered framework for gel electrophoresis image analysis. *Nature Communications* 16, 4087 (2025).
