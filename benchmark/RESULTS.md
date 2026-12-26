@@ -28,7 +28,7 @@ Version 0.1.5 is better: its F1 is 5.8 points higher (2.3 to 10.3). The ranges o
 
 Version 0.1.5 was right about bright or dark bands on 60 of the 60 gels, and version 0.1 on 59. A program worked out the right answers from the pixels in the lane boxes, and Claude, an AI, corrected one of them. No person has checked them.
 
-We took out the scores that version 0.1 came out with, because Claude had cropped some of those pictures and the model had been told whether the bands were bright or dark.
+The scores first published for version 0.1 were higher. For those, Claude had cropped some of the pictures, and the model had been told whether the bands were bright or dark.
 
 ## What changed since version 0.1
 

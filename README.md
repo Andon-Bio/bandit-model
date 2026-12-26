@@ -35,10 +35,10 @@ Precision is the share of its marks that were right. Recall is the share of real
 
 ## What's new in version 0.1.5
 
-- **It tells bright from dark bands by itself.** Version 0.1 guessed from the brightest and darkest parts of the picture. The new step was right on 233 of 236 other published gels.
+- **It tells bright from dark bands by itself.** Some gels have bright bands and some have dark ones, and the model has to know which. On 236 other published gels, version 0.1.5 got 233 right and version 0.1 got 218.
 - **More published gels.** It learned lanes from 254 pictures instead of 148.
 - **More difficult practice gels.** A program drew 8,000 more, with up to 60 lanes and with leaning or bent lanes.
-- **A second look.** After the whole picture, the model looks again at the part that holds the lanes, so it misses fewer narrow ones.
+- **A second look.** Version 0.1 looked once, at the whole picture. Version 0.1.5 then looks again at the part that holds the lanes, so it misses fewer narrow ones.
 
 [What changed since version 0.1](benchmark/RESULTS.md#what-changed-since-version-01) shows how much each change adds.
 
