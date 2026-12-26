@@ -16,20 +16,22 @@ This model was partly inspired by [GelGenie](https://github.com/mattaq31/GelGeni
 
 ## How well it works
 
-We tested versions 0.1.5 and 0.1 of the BandIt model on the same 60 published gels, which neither had learned from. These gels contain 753 lanes and come from 40 labs. The model got the published picture and nothing else.
+**The task:** look at a picture of a gel and mark the middle of every lane, with no other help. A mark is right if it lands close to the middle of a real lane.
 
-| Finding lanes | Precision | Recall | F1 |
-|---|---|---|---|
-| Version 0.1.5 | 96.5% | 92.7% | 94.6% |
-| Version 0.1 | 94.7% | 83.5% | 88.8% |
+**The test:** 60 published gels from 40 labs, with 753 lanes. The model hadn't learned from any of them. A molecular biologist with >15 years of hands-on experience boxed or checked every lane, and we compared the model's marks with those boxes.
 
-Of the lanes that version 0.1.5 reported, 96.5% were right (precision). Of the lanes on the gels, it found 92.7% (recall). F1 combines the two. Version 0.1.5 is better: its F1 is 5.8 points higher (95% confidence interval 2.3 to 10.3).
+**The result:** version 0.1.5 found 698 of the 753 lanes and missed 55. It also marked 25 places that weren't lanes. On 39 of the 60 gels, it got every lane right.
 
-18 of the 60 pictures show more than the row of lanes that we scored. The model also reported 29 lanes to the left or right of that row. We didn't count those, because nobody has located the lanes there.
+| | Lanes found | Lanes missed | False lanes | Precision | Recall | F1 |
+|---|---|---|---|---|---|---|
+| Version 0.1.5 | 698 | 55 | 25 | 96.5% | 92.7% | 94.6% |
+| Version 0.1 | 629 | 124 | 35 | 94.7% | 83.5% | 88.8% |
+
+Precision is the share of its marks that were right. Recall is the share of real lanes it found. F1 combines the two.
 
 **It works best on one gel with one row of wells.** If your picture shows more, crop it first.
 
-A molecular biologist with >15 years of hands-on experience boxed or checked every lane. [Methods and results](benchmark/RESULTS.md) explains how we scored the model and shows which gels it finds hardest.
+[Methods and results](benchmark/RESULTS.md) explains how we scored the model and shows which gels it finds hardest.
 
 ## What's new in version 0.1.5
 
