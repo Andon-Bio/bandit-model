@@ -16,18 +16,18 @@ This model was partly inspired by [GelGenie](https://github.com/mattaq31/GelGeni
 
 ## How well it works
 
-We tested versions 0.1.5 and 0.1 of the BandIt model on the same 60 published gels, which neither had learned from. These gels contain 753 lanes and come from 40 labs. The model got the picture and nothing else, but Claude, an AI, had cropped 18 of the 60 pictures to one gel with one row of wells. The last two rows show the scores with those 18 uncropped. There, 29 lanes that version 0.1.5 reported to the left or right of the scored part weren't counted, because nobody has located the lanes there.
+We tested versions 0.1.5 and 0.1 of the BandIt model on the same 60 published gels, which neither had learned from. These gels contain 753 lanes and come from 40 labs. The model got the published picture and nothing else.
 
 | Finding lanes | Precision | Recall | F1 |
 |---|---|---|---|
-| Version 0.1.5 | 98.8% | 96.7% | 97.7% |
-| Version 0.1 | 97.1% | 93.0% | 95.0% |
-| Version 0.1.5, uncropped pictures | 96.5% | 92.7% | 94.6% |
-| Version 0.1, uncropped pictures | 94.7% | 83.5% | 88.8% |
+| Version 0.1.5 | 96.5% | 92.7% | 94.6% |
+| Version 0.1 | 94.7% | 83.5% | 88.8% |
 
-In the first two rows, every picture shows one gel with one row of wells. Of the lanes that version 0.1.5 reported there, 98.8% were right (precision). Of the lanes on the gels, it found 96.7% (recall). F1 combines the two. Version 0.1.5 is better: its F1 is 2.7 points higher (95% confidence interval 0.9 to 5.1).
+Of the lanes that version 0.1.5 reported, 96.5% were right (precision). Of the lanes on the gels, it found 92.7% (recall). F1 combines the two. Version 0.1.5 is better: its F1 is 5.8 points higher (95% confidence interval 2.3 to 10.3).
 
-**Give it one gel with one row of wells.** If your picture shows more, crop it first.
+18 of the 60 pictures show more than the row of lanes that we scored. The model also reported 29 lanes to the left or right of that row. We didn't count those, because nobody has located the lanes there.
+
+**It works best on one gel with one row of wells.** If your picture shows more, crop it first.
 
 A molecular biologist with >15 years of hands-on experience boxed or checked every lane. [Methods and results](benchmark/RESULTS.md) explains how we scored the model and shows which gels it finds hardest.
 
