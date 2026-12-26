@@ -1,0 +1,52 @@
+# Publishes a new version. When the version in lanefinder/__init__.py has no tag yet, and
+# release-notes/VERSION.md exists, this makes the tag and the release with that text.
+# In every other case it does nothing. It never changes a tag or a release that exists.
+name: Release
+
+on:
+  push:
+    branches: [main]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: release
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Tag and release a new version
+        env:
+          GH_TOKEN: ${{ github.token }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          raw() { gh api -H "Accept: application/vnd.github.raw+json" "repos/$GITHUB_REPOSITORY/contents/$1?ref=$GITHUB_SHA"; }
+
+          version=$(raw lanefinder/__init__.py | sed -n 's/^__version__ = "\(.*\)"$/\1/p')
+          if ! [[ $version =~ ^[0-9]+(\.[0-9]+)+$ ]]; then
+            echo "::error::No version number in lanefinder/__init__.py"
+            exit 1
+          fi
+
+          tags=$(gh api --paginate "repos/$GITHUB_REPOSITORY/git/matching-refs/tags/v$version" --jq '.[].ref')
+          if grep -qxF "refs/tags/v$version" <<< "$tags"; then
+            echo "Version $version already has a tag. Nothing to do."
+            exit 0
+          fi
+
+          files=$(gh api "repos/$GITHUB_REPOSITORY/git/trees/$GITHUB_SHA?recursive=1" --jq '.tree[].path')
+          if ! grep -qxF "release-notes/$version.md" <<< "$files"; then
+            echo "Version $version has no release-notes/$version.md. Nothing to do."
+            exit 0
+          fi
+
+          raw "release-notes/$version.md" > notes.md
+          if ! grep -q '[^[:space:]]' notes.md; then
+            echo "::error::release-notes/$version.md is empty"
+            exit 1
+          fi
+          gh release create "v$version" --repo "$GITHUB_REPOSITORY" --target "$GITHUB_SHA" --title "BandIt model $version" --notes-file notes.md
