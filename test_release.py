@@ -70,3 +70,8 @@ def test_scoring_rules():
     assert result([95, 105, 200, 300]) == {"false": 1}  # one found lane for each real lane
     assert result([100, 200, 300, 395, 405]) == {"false": 1, "unsure_found": 1}
     assert result([100, 200, 300, 500]) == {"false": 1, "false_on_empty": 1}
+
+
+def test_works_out_bright_or_dark_by_itself():
+    a = drawn()
+    assert near(find(a)) and near(find(65535 - a))  # nobody says which way round the picture is

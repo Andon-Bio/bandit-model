@@ -4,7 +4,7 @@
 
 To score the model on gels of your own, make a folder with your pictures and a file called `set.json`, with one entry for each row of wells:
 
-    [{"id": "gel1", "picture": "gel1.png", "box": [0, 0, 600, 400], "bands": "dark",
+    [{"id": "gel1", "picture": "gel1.png", "box": [0, 0, 600, 400],
       "lanes_x": [100, 180, 260], "unsure_lanes_x": [], "empty_labeled_x": [],
       "lane_width": 60, "kind": "protein", "lab": "ours"}]
 
@@ -16,4 +16,4 @@ Then run, from this folder:
     python score.py /path/to/folder bandit_model --out results.json
     python precision_recall.py /path/to/folder/set.json results.json
 
-**Score another method:** put a file in `methods/` with a line `ABOUT = "..."` and a function `lanes(pixels, bright)` that returns the middle of each lane in pixels. Then give its name to `score.py`.
+**Score another method:** put a file in `methods/` with a line `ABOUT = "..."` and a function `lanes(pixels)` that returns the middle of each lane in pixels. Then give its name to `score.py`.

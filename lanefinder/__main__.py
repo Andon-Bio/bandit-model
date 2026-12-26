@@ -2,7 +2,7 @@
 
     python -m lanefinder gel.tif                     prints the lanes as JSON
     python -m lanefinder gel.tif --marked out.png    also saves the picture with the lanes drawn on
-    python -m lanefinder gel.tif --bands dark        says that bands are dark, instead of guessing
+    python -m lanefinder gel.tif --bands dark        says that bands are dark; left out, the model works it out
 """
 
 import argparse
@@ -17,7 +17,7 @@ from . import find, guess_bright, read
 def main():
     a = argparse.ArgumentParser(prog="lanefinder", description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     a.add_argument("picture")
-    a.add_argument("--bands", choices=["bright", "dark"], help="left out, it is guessed")
+    a.add_argument("--bands", choices=["bright", "dark"], help="left out, the model works it out")
     a.add_argument("--marked", help="save the picture here with the lanes drawn on")
     a = a.parse_args()
     pixels = read(a.picture)

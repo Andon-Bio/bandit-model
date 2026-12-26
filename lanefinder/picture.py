@@ -14,9 +14,3 @@ def read(path) -> np.ndarray:
         im = im.convert("RGBA")
         im = Image.alpha_composite(Image.new("RGBA", im.size, "white"), im)
     return np.asarray(im.convert("RGB").convert("L"))
-
-
-def guess_bright(pixels: np.ndarray) -> bool:
-    """Whether bands look brighter than the gel. A guess: most of a picture is plain gel, so bands are the rarer side."""
-    low, middle, high = np.percentile(pixels, [0.5, 50, 99.5])
-    return bool(high - middle >= middle - low)

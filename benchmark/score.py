@@ -2,9 +2,9 @@
 
     python score.py SET_FOLDER METHOD [METHOD ...] [--out results.json]
 
-METHOD names a file in methods/ with a function `lanes(pixels, bright)` that returns the middle of each lane in
-pixels. Every method gets the same thing: one row of wells at full width, and whether bands are bright or dark.
-None gets the number of lanes.
+METHOD names a file in methods/ with a function `lanes(pixels)` that returns the middle of each lane in pixels.
+Every method gets the same thing, the pixels inside `box`, and nothing else: not whether bands are bright or dark,
+not the number of lanes and not the kind of gel.
 
 The rules:
 1. A found lane matches a real lane when their middles are close: within 0.4 of the usual distance between neighboring
@@ -87,7 +87,7 @@ def one(job):
     x0, y0, x1, y1 = row["box"]
     pixels, failed, start = read(folder / row["picture"])[y0:y1, x0:x1], {}, time.time()
     try:
-        found = [float(x) + x0 for x in method.lanes(pixels, row["bands"] == "bright")]
+        found = [float(x) + x0 for x in method.lanes(pixels)]
     except Exception as exc:  # a method that can't handle a picture is scored as finding nothing
         found, failed = [], {"failed": f"{type(exc).__name__}: {exc}"}
     return {**compare(found, row), "found_x": [round(f, 1) for f in found], "seconds": round(time.time() - start, 2), **failed}

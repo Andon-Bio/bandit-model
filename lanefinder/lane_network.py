@@ -1,6 +1,6 @@
 """Lanes from a small network, in numpy only. Trained on drawn gels, then on published ones.
 
-    lanes = find(signal, bright)   # signal: 2D array of pixel values; bright: whether bands are bright
+    lanes = find(signal)   # signal: 2D array of pixel values. The model works out whether bands are bright or dark
 
 Each lane is {"x": middle, "x0": left, "x1": right, "score": 0 to 1} in pixels of `signal`.
 The network gives middles only. x0 and x1 are the middle plus or minus 0.4 of the usual spacing.
@@ -18,6 +18,7 @@ HEIGHT, WIDTH = 120, 512  # what the network looks at
 CUT = 0.4  # a lane is reported from this score on
 LOOKS = 0, 0.015, -0.015  # looks at the picture whole, trimmed and with a margin, so a small trim rarely matters
 CLOSE = 0.4  # of the usual space between lanes; nearer than this to a surer lane, it is the same lane
+AROUND, MOST = 1.5, 0.85  # how much a second look takes in
 APART = 7  # columns of the small picture; closer peaks count as one lane
 
 
@@ -81,8 +82,8 @@ def _along(x, w, b, gap):
     return sum(w[:, :, k] @ x[:, k * gap:k * gap + n] for k in range(w.shape[2])) + b[:, None]
 
 
-def scores(p: np.ndarray, net: dict) -> np.ndarray:
-    """How much each column of the small picture looks like the middle of a lane."""
+def _inner(p: np.ndarray, net: dict) -> np.ndarray:
+    """What the network has made of the small picture just before its answer, over (values, half the columns)."""
     x = _looks(p)
     for i in range(4):
         x = np.maximum(_conv(x, net[f"a{i}w"], net[f"a{i}b"], (2, 2 if i == 0 else 1)), 0)
@@ -91,6 +92,12 @@ def scores(p: np.ndarray, net: dict) -> np.ndarray:
     z = net["pw"][:, :, 0] @ np.concatenate([x.mean(1), x.max(1)]) + net["pb"][:, None]
     for i, gap in enumerate((1, 2, 4, 8, 16, 1)):
         z = z + np.maximum(_along(z, net[f"t{i}w"], net[f"t{i}b"], gap), 0)
+    return z
+
+
+def scores(p: np.ndarray, net: dict) -> np.ndarray:
+    """How much each column of the small picture looks like the middle of a lane."""
+    z = _inner(p, net)
     out = np.zeros(2 * z.shape[1] + 2, np.float32)
     for k in range(4):
         out[k:k + 2 * z.shape[1]:2] += net["ow"][:, 0, k] @ z
@@ -101,6 +108,24 @@ def scores(p: np.ndarray, net: dict) -> np.ndarray:
 def load(path: Path = Path(__file__).with_name("lane_network.npz")) -> dict:
     with np.load(path, allow_pickle=False) as f:
         return {k: f[k] for k in f.files}
+
+
+@lru_cache(maxsize=1)
+def _weights(path: Path = Path(__file__).with_name("bright_or_dark.npz")) -> np.ndarray:
+    with np.load(path, allow_pickle=False) as f:
+        return f["w"]
+
+
+def guess_bright(signal: np.ndarray, net: dict | None = None) -> bool:
+    """Whether the bands are brighter than the gel.
+
+    The network reads the picture as it is and turned negative. A small rule, learned from published gels, compares the two readings.
+    """
+    net = net or load()
+    signal = np.asarray(signal)
+    a, b = (_inner(small(signal, bright), net) for bright in (True, False))
+    a, b = (np.concatenate([z.mean(1), z.max(1), z.std(1)]) for z in (a, b))
+    return bool((a - b) @ _weights() > 0)
 
 
 def _look(signal: np.ndarray, bright: bool, net: dict, share: float) -> np.ndarray:
@@ -119,9 +144,8 @@ def _look(signal: np.ndarray, bright: bool, net: dict, share: float) -> np.ndarr
     return np.interp(x, (np.arange(WIDTH) + 0.5) * (a.shape[1] + 2 * beside(a.shape)) / WIDTH, h)
 
 
-def find(signal: np.ndarray, bright: bool = True, net: dict | None = None, cut: float = CUT) -> list[dict]:
-    net = net or load()
-    signal = np.asarray(signal)
+def _found(signal: np.ndarray, bright: bool, net: dict, cut: float) -> list[dict]:
+    """The lanes in one look at a picture."""
     width, more = signal.shape[1], beside(signal.shape)
     h = np.mean([_look(signal, bright, net, share) for share in LOOKS], 0)
     h = np.round(h, 4)  # so that rounding on another computer rarely matters
@@ -139,3 +163,23 @@ def find(signal: np.ndarray, bright: bool = True, net: dict | None = None, cut: 
     where = lambda i: (i + 0.5) * scale - more  # noqa: E731
     return [{"x": where(i), "x0": max(0, round(where(i - half))), "x1": min(width, round(where(i + half))),
              "score": float(h[i])} for i in kept if 0 < where(i) < width]
+
+
+def find(signal: np.ndarray, bright: bool | None = None, net: dict | None = None, cut: float = CUT) -> list[dict]:
+    """The lanes of a picture. When they fill only a part of its width, the network looks again at that part alone.
+
+    The part reaches AROUND times the usual lane spacing past the outer lanes. No second look when it would take in more than MOST of the width.
+    """
+    net = net or load()
+    signal = np.asarray(signal)
+    bright = guess_bright(signal, net) if bright is None else bright
+    lanes, width = _found(signal, bright, net, cut), signal.shape[1]
+    if len(lanes) < 3:
+        return lanes
+    middles = [lane["x"] for lane in lanes]
+    more = AROUND * float(np.median(np.diff(middles)))
+    left, right = int(max(0, middles[0] - more)), int(min(width, middles[-1] + more))
+    if right - left > MOST * width:
+        return lanes
+    again = _found(signal[:, left:right], bright, net, cut)
+    return [{**lane, "x": lane["x"] + left, "x0": lane["x0"] + left, "x1": lane["x1"] + left} for lane in again] or lanes
